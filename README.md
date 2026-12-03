@@ -2,7 +2,7 @@
 
 Personal knowledge, writing, and experimentation website for **navsankhya.com**.
 
-Status: local Astro site with a Markdown resume, IT and non-IT blog foundations, and external profile links. Not deployed.
+Static Astro site hosted on Vercel, with a Markdown resume, IT and non-IT blogs, external profile links, and a contact form.
 
 ## Run locally
 
@@ -23,7 +23,20 @@ The initial implementation uses Astro 5 for compatibility with the installed Nod
 - Articles generate section listings, detail pages, homepage entries, RSS, and sitemap through the same publication filter.
 - The resume's Print resume button uses a print stylesheet; the browser can save a PDF.
 
-Production origin is configured as `https://navsankhya.com`. Vercel deployment remains a later step. Preview builds with `VERCEL_ENV=preview` have noindex metadata and disallow crawling.
+The configured canonical origin is `https://navsankhya.com`. Preview builds with `VERCEL_ENV=preview` have noindex metadata and disallow crawling.
+
+## Contact form setup
+
+1. Create a form in the [Web3Forms dashboard](https://app.web3forms.com/) and verify the recipient email if prompted. Copy the form's access key. Web3Forms uses the key to route submissions to your inbox. The key is public in the static build. Keep the recipient address in the dashboard.
+2. In the form's spam protection settings, select and enable **hCaptcha** so Web3Forms enforces verification at its endpoint. The page uses Web3Forms' shared free-plan hCaptcha site key, so no separate hCaptcha account or secret is required. Keep hCaptcha enabled because the form's browser validation can be bypassed. [Web3Forms hCaptcha setup](https://docs.web3forms.com/getting-started/customizations/spam-protection/hcaptcha)
+3. For local development, copy `.env.example` to `.env.local`, set `PUBLIC_WEB3FORMS_ACCESS_KEY`, and restart `npm run dev`. Open `http://127.0.0.1:4321/contact/`. A build with a blank key displays an unavailable message.
+4. In Vercel, open **Project Settings → Environment Variables**. Add `PUBLIC_WEB3FORMS_ACCESS_KEY` for Production and for any Preview environments that should accept messages. Use a separate Web3Forms test form and inbox for Preview if you want to verify delivery there. Rebuild or redeploy the desired environment after setting or changing the variable because Astro reads it at build time.
+
+Run `npm run check`, `npm test`, and `npm run build` before deployment. To test submission without email delivery, intercept the Web3Forms POST and return a mock response. Use `{"success":true}` with HTTP 200 for success, an error response for API failure, and a blocked request for network failure. Stub hCaptcha or intercept its SDK for automated tests. Verify that failures preserve the fields and successful responses clear them.
+
+After deploying a configured Vercel Preview, manually send one clearly labeled test message to the test inbox. Confirm the page stays on `/contact/`, the inbox receives the message with the `[Navsankhya]` subject prefix, and Reply addresses the visitor. Confirm an invalid or missing CAPTCHA is rejected. Promote through the normal Vercel workflow after preview verification.
+
+The browser loads the hCaptcha SDK and submits directly to Web3Forms. The free plan includes hCaptcha and currently allows 250 submissions per month. Domain restrictions, additional CAPTCHA options such as Turnstile, and higher quotas require a paid plan. Review the provider's retention settings for your form. [Web3Forms pricing](https://web3forms.com/pricing)
 
 ## Specification index
 
