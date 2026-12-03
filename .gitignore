@@ -12,6 +12,7 @@ service-account*.json
 .ssh/
 
 # Material that must stay outside the published repository
+/dev_input/20261129_172501.jpg
 private/
 confidential/
 *.local

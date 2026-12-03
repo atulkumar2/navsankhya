@@ -19,5 +19,47 @@ const articles = (await publishedArticles()).slice(0, 4);
   <section class="wrap section-block"><div class="section-heading"><div><p class="eyebrow">FROM THE NOTEBOOK</p><h2>Latest writing</h2></div></div>
     {articles.length ? <ArticleList articles={articles} /> : <div class="empty-state"><span class="empty-icon" aria-hidden="true">↳</span><div><h3>The notebook is just opening.</h3><p>Articles and experiment notes will appear here as they are published. In the meantime, get to know the person behind the notes.</p><a class="text-link" href="/resume/">Meet Atul <span aria-hidden="true">↗</span></a></div></div>}
   </section>
-  <section class="wrap about-strip"><div><p class="eyebrow">BEHIND THE NOTEBOOK</p><h2>Hi, I'm Atul.</h2><p>This is my space to share what I learn and what I try.<br />You can explore my professional journey or find me elsewhere.</p></div><div class="strip-links"><a href="/resume/">My resume <span>↗</span></a><a href="/links/">Around the web <span>↗</span></a><a href="/contact/">Contact</a></div></section>
+  <section class="wrap about-strip">
+    <div>
+      <p class="eyebrow">BEHIND THE NOTEBOOK</p>
+      <h2>Hi, I'm Atul.</h2>
+      <p>This is my space to share what I learn and what I try.<br />You can explore my professional journey or find me elsewhere.</p>
+      <div class="strip-links">
+        <a href="/resume/">My resume <span>↗</span></a>
+        <a href="/links/">Around the web <span>↗</span></a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+    <img
+      class="about-photo"
+      src="/images/behind-the-notebook-400.webp"
+      srcset="/images/behind-the-notebook-400.webp 1x, /images/behind-the-notebook-800.webp 2x"
+      alt="Atul Kumar on a boat in the backwaters, with a bridge behind him"
+      width="400"
+      height="231"
+      loading="lazy"
+      decoding="async"
+    />
+  </section>
 </Base>
+
+<style>
+  .about-photo {
+    display: block;
+    width: clamp(300px, 36vw, 400px);
+    max-width: 100%;
+    height: auto;
+    border-radius: 14px;
+  }
+
+  .about-strip .strip-links {
+    width: min(100%, 250px);
+    min-width: 0;
+    gap: .5rem;
+    margin-top: 1.25rem;
+  }
+
+  @media (max-width: 640px) {
+    .about-photo { width: min(100%, 400px); margin-top: 1.5rem; }
+  }
+</style>
