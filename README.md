@@ -38,6 +38,14 @@ After deploying a configured Vercel Preview, manually send one clearly labeled t
 
 The browser loads the hCaptcha SDK and submits directly to Web3Forms. The free plan includes hCaptcha and currently allows 250 submissions per month. Domain restrictions, additional CAPTCHA options such as Turnstile, and higher quotas require a paid plan. Review the provider's retention settings for your form. [Web3Forms pricing](https://web3forms.com/pricing)
 
+## Blog comments
+
+Published posts use Giscus with the **Announcements** category in `atulkumar2/navsankhya`. The public repository and category IDs are built in, so Vercel needs no additional environment variables. Commenting and reacting use a GitHub account.
+
+To use a different discussion repository or category, enable GitHub Discussions, install the [Giscus GitHub App](https://github.com/apps/giscus), and copy the repository and category names and IDs from the [Giscus configurator](https://giscus.app/) into the four `PUBLIC_GISCUS_*` variables shown in `.env.example`. Set them in `.env.local` or Vercel’s **Project Settings → Environment Variables**, then restart Astro or redeploy. For previews, use a separate discussion repository or set `PUBLIC_GISCUS_REPO=` to hide the widget.
+
+Strict pathname matching gives each article its own thread. Changing the slug or moving a post to another section changes its discussion mapping.
+
 ## Specification index
 
 - [Product specification](docs/product-spec.md): purpose, scope, routes, and acceptance criteria.
