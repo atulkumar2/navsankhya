@@ -1,10 +1,10 @@
 ---
 title: "Bengaluru to Kerala and Back on a 1,400 km Road Trip"
 description: "A six-day drive from Bengaluru through Fort Kochi, the Alleppey backwaters, Munnar and Coimbatore, with our itinerary, hotel costs and fuel estimate."
-publishedAt: "2026-12-06"
+publishedAt: "2026-12-07"
 type: article
 tags: ["Travel", "Road Trips", "Kerala"]
-draft: true
+draft: false
 cover: "/images/articles/kerala-road-trip/alleppey-paddle-boat-cover.webp"
 coverAlt: "A passenger aboard a boat with a woven canopy on the Alleppey backwaters, with a footbridge behind him"
 ---
