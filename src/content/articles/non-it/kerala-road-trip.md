@@ -9,7 +9,7 @@ cover: "/images/articles/kerala-road-trip/alleppey-paddle-boat-cover.webp"
 coverAlt: "A passenger aboard a boat with a woven canopy on the Alleppey backwaters, with a footbridge behind him"
 ---
 
-*From our paddle-boat outing on the Alleppey backwaters.*
+It took us about 14 hours to get from Whitefield to Fort Kochi. Two days later, we walked through paddy fields to board a hand-paddled boat in Alleppey.
 
 **27 November to 2 December 2026 · Six days · Five nights · About 1,400 km in our 2009 petrol Maruti Suzuki Swift Dzire**
 
@@ -33,6 +33,8 @@ coverAlt: "A passenger aboard a boat with a woven canopy on the Alleppey backwat
 
 **Bengaluru → Fort Kochi → Alleppey → Munnar → Coimbatore → Bengaluru**
 
+**On mobile, use the two shorter driving links below.** The full loop has four intermediate stops, while [Google Maps supports up to three waypoints in mobile browsers](https://developers.google.com/maps/documentation/urls/get-started#directions-action). The Top Station detour has its own map link.
+
 - [Open the full driving loop in Google Maps](https://www.google.com/maps/dir/?api=1&origin=Whitefield%2C+Bengaluru&destination=Whitefield%2C+Bengaluru&travelmode=driving&waypoints=Fort+Kochi%2C+Kochi%7CAlappuzha%2C+Kerala%7CMunnar%2C+Kerala%7CCoimbatore%2C+Tamil+Nadu)
 - [Whitefield to Fort Kochi via Hosur, Salem and Palakkad](https://www.google.com/maps/dir/?api=1&origin=Whitefield%2C+Bengaluru&destination=Chiramel+Residency%2C+Fort+Kochi&travelmode=driving&waypoints=Hosur%2C+Tamil+Nadu%7CSalem%2C+Tamil+Nadu%7CPalakkad%2C+Kerala)
 - [Fort Kochi back to Whitefield via Alleppey, Munnar and Coimbatore](https://www.google.com/maps/dir/?api=1&origin=Fort+Kochi%2C+Kochi&destination=Whitefield%2C+Bengaluru&travelmode=driving&waypoints=Alappuzha%2C+Kerala%7CMunnar%2C+Kerala%7CCoimbatore%2C+Tamil+Nadu)
@@ -50,7 +52,7 @@ coverAlt: "A passenger aboard a boat with a woven canopy on the Alleppey backwat
 | | Local driving across the trip | 50 km | |
 | | **Total** | **About 1,400 km** | |
 
-The day-by-day figures are estimates from our trip notes. Google Maps calculates its own routes between the stops. Use the two shorter links if your mobile browser drops a stop from the full loop.
+The day-by-day figures are estimates from our trip notes. Google Maps calculates its own routes between the stops.
 
 ## Day 1 · A long drive to Fort Kochi
 
@@ -212,7 +214,7 @@ We spent a little more time in Munnar before leaving for Coimbatore. The drive d
   <figcaption>The waterfall we saw on the descent from Munnar towards Coimbatore.</figcaption>
 </figure>
 
-The road towards Udumalpet passes through Chinnar Wildlife Sanctuary. At a forest checkpoint along the route, staff let us through at about 6:15 pm. The checkpoint rate on our trip was ₹50. [Kerala Forest Department’s Chinnar guide](https://www.forest.kerala.gov.in/images/Brochures/ChinnarWildlifeSanctuary.pdf)
+The road towards Udumalpet passes through Chinnar Wildlife Sanctuary. At a forest checkpoint along the route, staff let us through at about 6:15 pm. That was our crossing time, not a confirmed closing time. If you are planning a late drive, check access before leaving Munnar. The checkpoint rate on our trip was ₹50. [Kerala Forest Department’s Chinnar guide](https://www.forest.kerala.gov.in/images/Brochures/ChinnarWildlifeSanctuary.pdf)
 
 Our last night was at Wood Haven Inn near Coimbatore Airport. The rooms made generous use of wood, and the inn cooked meals in-house from a short vegetarian menu. Our dinner cost about ₹1,000. [Wood Haven Inn](https://www.makemytrip.com/hotels/wood_haven_inn-details-coimbatore.html)
 
@@ -269,6 +271,8 @@ These are the room rates we paid on this trip. The five nights averaged ₹3,640
 
 ## What the trip cost
 
+Our **partial budget was about ₹36,000**: about ₹25,400 in recorded expenses plus about ₹10,600 in estimated petrol. It excludes some meals, local transport, tickets and the purchase price of the Annual Pass, as detailed below.
+
 | Expense | Amount |
 | --- | ---: |
 | Five nights | ₹18,200 |
@@ -280,6 +284,8 @@ These are the room rates we paid on this trip. The five nights averaged ₹3,640
 | Additional highway tolls with our NHAI Annual Pass | ₹0 |
 | **Recorded subtotal** | **About ₹25,400** |
 | Estimated petrol | About ₹10,621 |
-| **Subtotal with estimated petrol** | **About ₹36,021** |
+| **Partial budget with estimated petrol** | **About ₹36,000** |
+
+We paid ₹0 in extra highway tolls on this trip using an NHAI Annual Pass we already owned. This was our experience; the pass’s purchase price is not included in the budget.
 
 At an estimated 14.5 km/l, the roughly 1,400 km loop works out to about 96.6 litres. We used the trip’s average petrol price of ₹110 per litre for the estimate. The subtotal excludes the forest checkpoint and tea garden rates mentioned above, the per-person fare for the Kochi ferry, and tickets at Bastion Bungalow and the Naval Maritime Museum. It also excludes the Water Metro, the Alleppey return ferry, the auto ride, other meals including dinner in Munnar, and the original purchase price of the Annual Pass.
