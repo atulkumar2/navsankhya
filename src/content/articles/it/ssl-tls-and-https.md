@@ -12,6 +12,7 @@ When you open `https://www.google.com`, the browser and Google need to agree on 
 
 TLS solves these as separate problems. A key exchange creates shared secret material; a certificate and a handshake signature authenticate the server; a key derivation function turns the secret material into separate traffic keys; and an authenticated cipher protects HTTP data. This article follows that process in TLS 1.3 and shows where the familiar public-key, AES, and man-in-the-middle (MITM) ideas fit.
 
+For the related question of what an inspection proxy can see on a managed device, including passkeys and session cookies, read [HTTPS, passkeys, and what your employer can see](/it/https-passkeys-and-employer-visibility/).
 > **Scope:** The examples describe a conventional TLS 1.3 handshake using ephemeral elliptic-curve Diffie-Hellman (ECDHE), a certificate, and an AEAD cipher. They explain a common configuration, not a claim about the algorithms selected by every Google edge, every browser, or every connection. TLS 1.3 also supports other key-establishment modes, and servers can change their configuration over time.
 
 ## The short version
@@ -286,6 +287,15 @@ TLS 1.3 cipher-suite names pair an AEAD record algorithm with a hash for HKDF. F
 
 **Important distinction:** in TLS 1.3, the cipher suite does not choose the certificate signature algorithm or the ECDHE group. Those are negotiated through other parameters. A certificate could use an RSA-PSS, ECDSA, or EdDSA signing key while the session uses an ECDHE group and AES-GCM. A server may also choose ChaCha20-Poly1305. Do not infer "Google uses AES-256," "Google uses an RSA certificate," or "ECDHE always uses this curve" just from the URL or from the fact that the site uses HTTPS.
 
+### How the algorithms differ
+
+| Algorithm or family | Kind | Role in the connection | Does not do |
+| --- | --- | --- | --- |
+| ECDHE (for example, a standardized elliptic-curve group) | Key agreement | Combines each endpoint's private scalar with the other endpoint's public point to create shared secret material. | It does not authenticate the peer or encrypt HTTP records by itself. |
+| RSA-PSS, ECDSA, or EdDSA | Digital signatures | A certificate public key verifies the server's `CertificateVerify` proof over the handshake transcript. | It does not provide the TLS 1.3 record cipher or the ECDHE shared secret. TLS 1.3 does not use RSA key transport. |
+| AES-GCM or ChaCha20-Poly1305 | Symmetric authenticated encryption (AEAD) | Protects TLS records after TLS derives the traffic keys. | It does not establish the key or identify the website. |
+| HKDF with SHA-256 or SHA-384 | Key derivation | Turns handshake secret material and transcript context into separate keys and IVs. | It is not an encryption algorithm or a public-key exchange. |
+| ML-KEM (FIPS 203) | Post-quantum key encapsulation | Can establish shared secret material in a supported post-quantum or hybrid key-establishment design. | It is not a record cipher or a digital-signature algorithm. |
 ### Why brute-forcing AES-256 is not a practical plan
 
 An AES-256 key has `2^256` possible bit strings:
