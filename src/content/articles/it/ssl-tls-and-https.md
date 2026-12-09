@@ -279,23 +279,21 @@ AES is a symmetric block cipher: the same secret key is used by its encryption a
 
 TLS 1.3 cipher-suite names pair an AEAD record algorithm with a hash for HKDF. For example:
 
-| TLS 1.3 cipher suite | Record protection | HKDF hash | What the name does not specify |
-| --- | --- | --- | --- |
-| `TLS_AES_128_GCM_SHA256` | AES-128-GCM | SHA-256 | It does not specify an RSA certificate or an ECDHE curve. |
-| `TLS_AES_256_GCM_SHA384` | AES-256-GCM | SHA-384 | It does not mean the certificate uses AES or RSA. |
-| `TLS_CHACHA20_POLY1305_SHA256` | ChaCha20-Poly1305 | SHA-256 | ChaCha20 is an alternative AEAD, not an AES mode. |
+
+- **`TLS_AES_128_GCM_SHA256`:** AES-128-GCM protects records; SHA-256 is the HKDF hash.
+- **`TLS_AES_256_GCM_SHA384`:** AES-256-GCM protects records; SHA-384 is the HKDF hash.
+- **`TLS_CHACHA20_POLY1305_SHA256`:** ChaCha20-Poly1305 protects records; SHA-256 is the HKDF hash.
 
 **Important distinction:** in TLS 1.3, the cipher suite does not choose the certificate signature algorithm or the ECDHE group. Those are negotiated through other parameters. A certificate could use an RSA-PSS, ECDSA, or EdDSA signing key while the session uses an ECDHE group and AES-GCM. A server may also choose ChaCha20-Poly1305. Do not infer "Google uses AES-256," "Google uses an RSA certificate," or "ECDHE always uses this curve" just from the URL or from the fact that the site uses HTTPS.
 
 ### How the algorithms differ
 
-| Algorithm or family | Kind | Role in the connection | Does not do |
-| --- | --- | --- | --- |
-| ECDHE (for example, a standardized elliptic-curve group) | Key agreement | Combines each endpoint's private scalar with the other endpoint's public point to create shared secret material. | It does not authenticate the peer or encrypt HTTP records by itself. |
-| RSA-PSS, ECDSA, or EdDSA | Digital signatures | A certificate public key verifies the server's `CertificateVerify` proof over the handshake transcript. | It does not provide the TLS 1.3 record cipher or the ECDHE shared secret. TLS 1.3 does not use RSA key transport. |
-| AES-GCM or ChaCha20-Poly1305 | Symmetric authenticated encryption (AEAD) | Protects TLS records after TLS derives the traffic keys. | It does not establish the key or identify the website. |
-| HKDF with SHA-256 or SHA-384 | Key derivation | Turns handshake secret material and transcript context into separate keys and IVs. | It is not an encryption algorithm or a public-key exchange. |
-| ML-KEM (FIPS 203) | Post-quantum key encapsulation | Can establish shared secret material in a supported post-quantum or hybrid key-establishment design. | It is not a record cipher or a digital-signature algorithm. |
+- **ECDHE - key agreement:** combines each endpoint's private scalar with the other endpoint's public point to create shared secret material. It does not authenticate the peer or encrypt HTTP records by itself.
+- **RSA-PSS, ECDSA, or EdDSA - digital signatures:** the certificate public key verifies the server's `CertificateVerify` proof over the handshake transcript. TLS 1.3 does not use RSA key transport.
+- **AES-GCM or ChaCha20-Poly1305 - symmetric AEAD:** protects TLS records after TLS derives the traffic keys. It does not establish the key or identify the website.
+- **HKDF with SHA-256 or SHA-384 - key derivation:** turns secret material and transcript context into separate keys and IVs. It is not encryption or a public-key exchange.
+- **ML-KEM (FIPS 203) - post-quantum key encapsulation:** can establish shared secret material in a supported post-quantum or hybrid design. It is not a record cipher or digital signature.
+
 ### Why brute-forcing AES-256 is not a practical plan
 
 An AES-256 key has `2^256` possible bit strings:
