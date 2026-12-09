@@ -70,25 +70,25 @@ The curve operation is the group operation, often written as `+`. Scalar multipl
 Take the toy curve over the finite field modulo 17:
 
 ```text
-y� = x3 + 2x + 2  (mod 17)
+y^2 = x^3 + 2x + 2  (mod 17)
 G = (5, 1)
 ```
 
 For two distinct points `P=(x1,y1)` and `Q=(x2,y2)`, the slope and sum are:
 
 ```text
-? = (y2 - y1) / (x2 - x1)  (mod 17)
-x3 = ?� - x1 - x2           (mod 17)
-y3 = ?(x1 - x3) - y1        (mod 17)
+lambda = (y2 - y1) / (x2 - x1)  (mod 17)
+x3 = lambda^2 - x1 - x2           (mod 17)
+y3 = lambda * (x1 - x3) - y1     (mod 17)
 P + Q = (x3, y3)
 ```
 
 Division modulo 17 means multiplying by the modular inverse. To calculate `2G`, use the tangent (point-doubling) slope instead:
 
 ```text
-? = (3x1� + 2) / (2y1) = (3�5� + 2) / 2 = 77 / 2 = 13 (mod 17)
-x3 = 13� - 5 - 5 = 6 (mod 17)
-y3 = 13(5 - 6) - 1 = 3 (mod 17)
+lambda = (3*x1^2 + 2) / (2*y1) = (3*5^2 + 2) / 2 = 77 / 2 = 13 (mod 17)
+x3 = 13^2 - 5 - 5 = 6 (mod 17)
+y3 = 13 * (5 - 6) - 1 = 3 (mod 17)
 Therefore 2G = (6, 3).
 ```
 
@@ -144,19 +144,19 @@ The diagram shows one common full certificate-authenticated handshake over TCP. 
   <desc id="tls-narrow-desc">Six steps flow vertically from ClientHello and key shares through certificate validation and encrypted HTTP data.</desc>
   <rect width="390" height="850" rx="16" fill="#f6f8fb"/>
   <g font-family="system-ui, sans-serif" fill="#18324b">
-    <text x="24" y="38" font-size="16" font-weight="700">Browser ? Google server</text>
+    <text x="24" y="38" font-size="16" font-weight="700">Browser and Google server</text>
     <g font-size="14">
-      <rect x="20" y="58" width="350" height="90" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="86" font-weight="700">1 � Browser  server</text><text x="36" y="111">ClientHello, options, key share A</text><text x="36" y="132">(public handshake message)</text>
+      <rect x="20" y="58" width="350" height="90" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="86" font-weight="700">1. Browser to server</text><text x="36" y="111">ClientHello, options, key share A</text><text x="36" y="132">(public handshake message)</text>
       <path d="M195 150v24m0 0l-7-10m7 10l7-10" stroke="#1769aa" stroke-width="2" fill="none"/>
-      <rect x="20" y="180" width="350" height="90" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="208" font-weight="700">2 � Server  browser</text><text x="36" y="233">ServerHello, selected options, key share B</text><text x="36" y="254">Both sides can now derive handshake keys</text>
+      <rect x="20" y="180" width="350" height="90" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="208" font-weight="700">2. Server to browser</text><text x="36" y="233">ServerHello, selected options, key share B</text><text x="36" y="254">Both sides can now derive handshake keys</text>
       <path d="M195 272v24m0 0l-7-10m7 10l7-10" stroke="#1769aa" stroke-width="2" fill="none"/>
-      <rect x="20" y="302" width="350" height="82" rx="12" fill="#e5f2ff" stroke="#9bbfe0"/><text x="36" y="333" font-weight="700">3 � Both endpoints</text><text x="36" y="358">ECDHE secret  HKDF handshake keys</text>
+      <rect x="20" y="302" width="350" height="82" rx="12" fill="#e5f2ff" stroke="#9bbfe0"/><text x="36" y="333" font-weight="700">3. Both endpoints</text><text x="36" y="358">ECDHE secret to HKDF handshake keys</text>
       <path d="M195 386v24m0 0l-7-10m7 10l7-10" stroke="#61758a" stroke-width="2" fill="none"/>
-      <rect x="20" y="416" width="350" height="92" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="444" font-weight="700">4 � Server  browser (encrypted)</text><text x="36" y="469">Certificate chain, CertificateVerify</text><text x="36" y="490">and Finished</text>
+      <rect x="20" y="416" width="350" height="92" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="444" font-weight="700">4. Server to browser (encrypted)</text><text x="36" y="469">Certificate chain, CertificateVerify</text><text x="36" y="490">and Finished</text>
       <path d="M195 510v24m0 0l-7-10m7 10l7-10" stroke="#61758a" stroke-width="2" fill="none"/>
-      <rect x="20" y="540" width="350" height="92" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="568" font-weight="700">5 � Browser checks identity</text><text x="36" y="593">Chain, hostname, validity, signature;</text><text x="36" y="614">then sends its Finished message</text>
+      <rect x="20" y="540" width="350" height="92" rx="12" fill="#fff" stroke="#b7c9d8"/><text x="36" y="568" font-weight="700">5. Browser checks identity</text><text x="36" y="593">Chain, hostname, validity, signature;</text><text x="36" y="614">then sends its Finished message</text>
       <path d="M195 634v24m0 0l-7-10m7 10l7-10" stroke="#167348" stroke-width="2" fill="none"/>
-      <rect x="20" y="664" width="350" height="92" rx="12" fill="#e6f6ed" stroke="#a6d3b8"/><text x="36" y="692" font-weight="700">6 � Both endpoints</text><text x="36" y="717">Derive client/server application keys;</text><text x="36" y="738">send encrypted HTTP records</text>
+      <rect x="20" y="664" width="350" height="92" rx="12" fill="#e6f6ed" stroke="#a6d3b8"/><text x="36" y="692" font-weight="700">6. Both endpoints</text><text x="36" y="717">Derive client/server application keys;</text><text x="36" y="738">send encrypted HTTP records</text>
     </g>
   </g>
 </svg>
@@ -208,7 +208,7 @@ The left path is an attempted impersonation that fails validation. The right pat
     <rect x="700" y="115" width="160" height="58" rx="10" fill="#fff" stroke="#9db4c7"/><text x="780" y="150" text-anchor="middle" font-size="16">Real website</text>
     <line x1="200" y1="132" x2="360" y2="132" stroke="#bb4a42" stroke-width="3"/><path d="M360 132l-12-7v14z" fill="#bb4a42"/><text x="280" y="120" text-anchor="middle" font-size="13">fake certificate</text>
     <line x1="360" y1="158" x2="208" y2="158" stroke="#bb4a42" stroke-width="2" stroke-dasharray="7 6"/><path d="M208 158l12-7v14z" fill="#bb4a42"/>
-    <text x="450" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#a3312c">Certificate/hostname check fails  connection blocked</text>
+     <text x="450" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#a3312c">Certificate/hostname check fails; connection blocked</text>
     <line x1="38" y1="225" x2="860" y2="225" stroke="#d6e0e8"/>
     <text x="30" y="265" font-size="17" font-weight="700">Trusted inspection proxy</text>
     <rect x="38" y="290" width="160" height="58" rx="10" fill="#fff" stroke="#9db4c7"/><text x="118" y="325" text-anchor="middle" font-size="16">Browser</text>
@@ -227,16 +227,16 @@ The left path is an attempted impersonation that fails validation. The right pat
   <rect width="390" height="840" rx="16" fill="#f6f8fb"/>
   <g font-family="system-ui, sans-serif" fill="#18324b" font-size="14">
     <text x="20" y="34" font-size="17" font-weight="700">Attempted impersonation</text>
-    <rect x="20" y="58" width="350" height="56" rx="10" fill="#fff" stroke="#9db4c7"/><text x="195" y="92" text-anchor="middle">Browser  fake server: fake certificate</text>
+     <rect x="20" y="58" width="350" height="56" rx="10" fill="#fff" stroke="#9db4c7"/><text x="195" y="92" text-anchor="middle">Browser to fake server: fake certificate</text>
     <path d="M195 118v26m0 0l-7-10m7 10l7-10" stroke="#bb4a42" stroke-width="2" fill="none"/>
     <rect x="20" y="152" width="350" height="70" rx="10" fill="#fff1ef" stroke="#d69b96"/><text x="36" y="180" font-weight="700">Hostname / trust check fails</text><text x="36" y="203">Browser blocks the connection</text>
     <line x1="20" y1="250" x2="370" y2="250" stroke="#d6e0e8"/>
     <text x="20" y="286" font-size="17" font-weight="700">Trusted inspection proxy</text>
-    <rect x="20" y="312" width="350" height="62" rx="10" fill="#fff" stroke="#9db4c7"/><text x="195" y="350" text-anchor="middle">Browser ? proxy � TLS session 1</text>
+     <rect x="20" y="312" width="350" height="62" rx="10" fill="#fff" stroke="#9db4c7"/><text x="195" y="350" text-anchor="middle">Browser to proxy: TLS session 1</text>
     <path d="M195 378v26m0 0l-7-10m7 10l7-10" stroke="#1769aa" stroke-width="2" fill="none"/>
     <rect x="20" y="412" width="350" height="86" rx="10" fill="#e5f2ff" stroke="#82add2"/><text x="36" y="442" font-weight="700">Proxy decrypts the browser-side TLS</text><text x="36" y="468">and can inspect the HTTP content</text>
     <path d="M195 502v26m0 0l-7-10m7 10l7-10" stroke="#1769aa" stroke-width="2" fill="none"/>
-    <rect x="20" y="536" width="350" height="62" rx="10" fill="#fff" stroke="#9db4c7"/><text x="195" y="574" text-anchor="middle">Proxy ? website � TLS session 2</text>
+     <rect x="20" y="536" width="350" height="62" rx="10" fill="#fff" stroke="#9db4c7"/><text x="195" y="574" text-anchor="middle">Proxy to website: TLS session 2</text>
     <path d="M195 602v26m0 0l-7-10m7 10l7-10" stroke="#167348" stroke-width="2" fill="none"/>
     <rect x="20" y="636" width="350" height="84" rx="10" fill="#e6f6ed" stroke="#a6d3b8"/><text x="36" y="667" font-weight="700">Why this works</text><text x="36" y="693">Browser trusts the proxy's CA; proxy</text><text x="36" y="712">terminates both connections</text>
   </g>
@@ -251,8 +251,8 @@ An inspection proxy can also make its presence visible through device policy, lo
 The ECDHE result is input key material, not an AES key that TLS simply copies into a cipher. TLS 1.3 uses HKDF (HMAC-based Extract-and-Expand Key Derivation Function) with the hash chosen by the cipher suite. Conceptually:
 
 ```text
-HKDF-Extract(salt, input_key_material)  pseudorandom key (PRK)
-HKDF-Expand(PRK, context/info, output_length)  derived key material
+HKDF-Extract(salt, input_key_material) -> pseudorandom key (PRK)
+HKDF-Expand(PRK, context/info, output_length) -> derived key material
 ```
 
 In TLS 1.3, the schedule also incorporates the handshake transcript-the hash of the handshake messages-and uses distinct labels for distinct purposes. A simplified view of the full handshake is:
@@ -288,13 +288,13 @@ TLS 1.3 cipher-suite names pair an AEAD record algorithm with a hash for HKDF. F
 
 ### Why brute-forcing AES-256 is not a practical plan
 
-An AES-256 key has `2�56` possible bit strings:
+An AES-256 key has `2^256` possible bit strings:
 
 ```text
-2�56 � 1.16 x 1077 candidate keys
+2^256 approx 1.16 x 10^77 candidate keys
 ```
 
-Even granting an implausibly capable attacker a sustained rate of **1018 independent key tests per second**, exhaustive search would take about `3.67 x 1051` years in the worst case, or half that on average if the right key is uniformly positioned in the search order. This is an illustrative calculation: it assumes a perfect test for a candidate key and ignores hardware, energy, communication, and implementation constraints. It is not a forecast of a real attacker's hardware.
+Even granting an implausibly capable attacker a sustained rate of **10^18 independent key tests per second**, exhaustive search would take about `3.67 x 10^51` years in the worst case, or half that on average if the right key is uniformly positioned in the search order. This is an illustrative calculation: it assumes a perfect test for a candidate key and ignores hardware, energy, communication, and implementation constraints. It is not a forecast of a real attacker's hardware.
 
 Real attacks usually look for a weaker link: stolen endpoint keys, malware, weak passwords, bad random-number generation, software bugs, misissued certificates, or a compromised trust root. The security of the whole HTTPS session is not summarized by one AES key length.
 
@@ -303,7 +303,7 @@ Real attacks usually look for a weaker link: stolen endpoint keys, malware, weak
 Large, fault-tolerant quantum computers would change the public-key picture more than the symmetric-key picture:
 
 - **ECDHE and RSA:** Shor's algorithm would make the underlying discrete-logarithm and integer-factorization problems tractable on a sufficiently capable fault-tolerant quantum computer. That would break the current public-key mechanisms used for ECDHE and many certificate signatures.
-- **AES:** Grover's algorithm gives an idealized quadratic speed-up for unstructured search, reducing generic exhaustive-search work for an `n`-bit key from roughly `2�` to roughly `2�?�` quantum queries. That is not a practical real-time conversion factor; fault-tolerant circuits, error correction, query depth, and hardware scale matter. AES-256 is often selected to retain a large symmetric-key margin in a post-quantum setting.
+- **AES:** Grover's algorithm gives an idealized quadratic speed-up for unstructured search, reducing generic exhaustive-search work for an `n`-bit key from roughly `2^n` to roughly `2^(n/2)` quantum queries. That is not a practical real-time conversion factor; fault-tolerant circuits, error correction, query depth, and hardware scale matter. AES-256 is often selected to retain a large symmetric-key margin in a post-quantum setting.
 - **Captured traffic:** An attacker could record encrypted traffic today and try to decrypt it later if a future quantum computer can break the key establishment used for that traffic. Ephemeral ECDHE provides forward secrecy against later theft of the server's long-term certificate private key, but it does not protect a recorded session from a future cryptographically relevant quantum computer that can solve the ECDHE problem.
 
 NIST has finalized post-quantum standards including ML-KEM (FIPS 203) for key encapsulation, ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) for digital signatures. ML-KEM is a key-establishment building block; it is not a replacement for AES and it is not itself a certificate signature scheme. TLS deployment requires protocol and implementation support, certificate ecosystem changes for signatures, and careful migration testing. Hybrid key establishment can combine a classical exchange with a post-quantum KEM during the transition, but the exact groups and support are implementation- and version-dependent. Do not assume a given public website already uses a post-quantum or hybrid handshake; inspect the connection made by your own client.
