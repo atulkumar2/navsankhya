@@ -17,9 +17,9 @@ This thought emerged during a casual conversation about software systems and bus
 
 The underlying principle is simple: **Good systems emerge through repeated observation, abstraction, experimentation, and refinement.**
 
-![Iterative architecture: observe diverse workflows, discover common patterns, design a flexible default with extensions, then build, observe, measure and refine.](/images/articles/iterative-software-architecture-minimum-friction/iterative-architecture.svg)
+![Iterative architecture: observe diverse workflows, discover common patterns, design a flexible default with extensions, then build, observe, measure and refine.](/images/articles/iterative-software-architecture-minimum-friction/iterative-architecture.webp)
 
-*An iterative approach to software architecture: discover common patterns, build reusable capabilities, continuously reduce user friction.*
+*The diagram illustrates a default workflow with extensions for genuine variations. The 80–90% figure is an example of coverage a team might evaluate against its own workflows.*
 
 ## 1. The Problem: Everyone Works Differently
 
