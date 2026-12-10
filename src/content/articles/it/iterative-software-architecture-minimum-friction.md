@@ -240,4 +240,8 @@ We need to build something sound, learn from reality, and improve it deliberatel
 
 ## References
 
+- Agile principles on frequent delivery, technical excellence, and regular reflection. [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles.html)
+- Incremental architecture and fitness functions for evaluating how well a system meets its goals as it changes. [Building Evolutionary Architectures](https://evolutionaryarchitecture.com/)
+- How event logs can reveal actual workflows, including variants and delays. [IEEE Task Force on Process Mining’s Process Mining Manifesto](https://iris.luiss.it/retrieve/6f849f2f-62ca-47fc-bcd6-39943a6a2003/978-3-642-28108-2_19.pdf)
+- An introduction to loss, gradient descent, generalization, and overfitting. [Google’s Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
 - [Attention Is All You Need (2017)](https://arxiv.org/abs/1706.03762)
