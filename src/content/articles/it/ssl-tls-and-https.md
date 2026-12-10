@@ -2,7 +2,7 @@
 title: "How HTTPS Really Works: From Public Keys to AES Encryption and MITM Protection"
 description: "Follow a browser-to-Google TLS 1.3 connection, from ECDHE public points and certificate authentication to HKDF traffic keys, AES, and MITM defenses."
 publishedAt: "2026-11-07"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 type: article
 tags: [security, ssl, tls, https, cryptography]
 draft: false
@@ -326,19 +326,11 @@ These commands let your own machine report one connection's negotiated details. 
 curl -v --http2 https://www.google.com/ -o /dev/null
 ```
 
-Look in verbose output for the negotiated TLS version, cipher, and ALPN protocol. On Windows Command Prompt or PowerShell, use `-o NUL` instead of `/dev/null`:
+The `-v` output reports the negotiated TLS version and cipher in the handshake diagnostics; exact formatting depends on curl's TLS backend. On Windows Command Prompt or PowerShell, use `-o NUL` instead of `/dev/null`:
 
 ```powershell
 curl.exe -v --http2 https://www.google.com/ -o NUL
 ```
-
-To print the TLS and cipher fields supported by your curl build:
-
-```sh
-curl -sS -o /dev/null -w 'TLS=%{ssl_version} cipher=%{ssl_cipher}\n' https://www.google.com/
-```
-
-If those fields are blank or unavailable, your curl build may not expose them through its TLS backend. `curl -V` shows which TLS library the build uses.
 
 ### With OpenSSL
 
@@ -355,6 +347,8 @@ openssl s_client -connect www.google.com:443 \
   -verify_return_error -showcerts
 ```
 
+Here `-verify_hostname` checks the requested host and `-verify_return_error` makes certificate-verification errors abort the handshake. The separate `-verify depth` option sets a certificate-chain depth limit; a value such as `-verify 0` is a depth setting, not a way to disable verification. Without `-verify_return_error`, `s_client` can report certificate errors and continue.
+
 On Unix-like shells, add `</dev/null` to end the interactive session after the handshake. In PowerShell, `</dev/null` is not valid; press `Ctrl+C` after you have captured the output or use a compatible input redirection. The certificate chain printed is what this connection presented. It may not reveal every TLS extension or the negotiated group in every OpenSSL version; use `-msg` or `-trace` if supported and consult that OpenSSL build's help. These flags are diagnostic and can produce verbose output.
 
 To query a certificate's subject, issuer, and validity dates from a saved PEM file:
@@ -363,7 +357,7 @@ To query a certificate's subject, issuer, and validity dates from a saved PEM fi
 openssl x509 -in server-cert.pem -noout -subject -issuer -dates -ext subjectAltName
 ```
 
-These are inspection examples, not a recipe for disabling verification. Do not use options such as `curl -k` or `openssl s_client -verify 0` for a normal security check; they hide the very authentication failure that prevents a simple MITM.
+These are inspection examples, not a recipe for disabling verification. Avoid `curl -k` or `curl --insecure` for a normal security check because they disable peer-certificate verification.
 
 ## What to remember
 
@@ -385,4 +379,6 @@ These are inspection examples, not a recipe for disabling verification. Do not u
 - [NIST FIPS 204: Module-Lattice-Based Digital Signature Standard (ML-DSA)](https://csrc.nist.gov/pubs/fips/204/final).
 - [NIST FIPS 205: Stateless Hash-Based Digital Signature Standard (SLH-DSA)](https://csrc.nist.gov/pubs/fips/205/final).
 - [NIST Post-Quantum Cryptography project and standards](https://csrc.nist.gov/projects/post-quantum-cryptography).
+- [curl man page: `-w`, `--write-out`](https://curl.se/docs/manpage.html#-w).
+- [OpenSSL 3.5 `s_client` options](https://docs.openssl.org/3.5/man1/openssl-s_client/#options).
 
