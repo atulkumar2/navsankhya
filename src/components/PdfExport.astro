@@ -1,0 +1,32 @@
+<div class="pdf-export">
+  <button class="print-button" type="button" data-pdf-export>Export as PDF <span aria-hidden="true">↗</span></button>
+  <p>Choose “Save as PDF” in the print dialog.</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-pdf-export]').forEach(button => {
+    button.addEventListener('click', async () => {
+      button.disabled = true;
+      try {
+        // Load offscreen article photos before the browser lays out printed pages.
+        const images = Array.from(document.querySelectorAll<HTMLImageElement>('main img'));
+        images.forEach(image => { image.loading = 'eager'; });
+        await Promise.allSettled([
+          document.fonts.ready,
+          ...images.map(image => image.decode()),
+        ]);
+        window.print();
+      } finally {
+        button.disabled = false;
+      }
+    });
+  });
+</script>
+
+<style>
+  .pdf-export { margin-block: 20px; }
+  .pdf-export .print-button { margin-top: 0; cursor: pointer; }
+  .pdf-export p { margin: 8px 0 0; font-size: 12px; }
+  .pdf-export button:disabled { cursor: wait; opacity: .65; }
+  @media print { .pdf-export { display: none !important; } }
+</style>

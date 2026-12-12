@@ -451,3 +451,18 @@ h3 { font-weight: 650; }
   .github-card h3 { font-size: 26px; }
   .github-intro-actions { gap: 20px; }
 }
+@media print {
+  @page { margin: 16mm; }
+  .back-link { display: none !important; }
+  .reading-page { padding: 0; }
+  .reading-page h1 { font-size: 26pt; line-height: 1.15; }
+  .reading-page .article-description { font-size: 12pt; }
+  .reading-page .article-meta { font-size: 9pt; }
+  .reading-page .prose { max-width: none; }
+  .reading-page img { max-width: 100%; max-height: 230mm; object-fit: contain; }
+  .reading-page figure, .reading-page img { break-inside: avoid; }
+  .reading-page pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow: visible; }
+  .reading-page table { width: 100%; font-size: 8pt; }
+  .reading-page th, .reading-page td { overflow-wrap: anywhere; }
+  .reading-page p, .reading-page li { orphans: 3; widows: 3; }
+}
