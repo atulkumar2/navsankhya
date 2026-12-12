@@ -6,7 +6,11 @@ updatedAt: "2026-12-12"
 type: experiment
 tags: [ai-research, data-analysis, automotive, supply-chain, curiosity, experiments]
 draft: false
+cover: "/images/articles/jimny-exports-ai-research/jimny-five-door.webp"
+coverAlt: "Blue five-door Suzuki Jimny viewed from the front, with both side doors visible."
 ---
+
+*Five-door Suzuki Jimny photographed by Ethan Llamas, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_JC74_1.5_GLX_AllGrip_5dr_Celestial_Blue_Pearl_Metallic_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and converted to WebP.*
 
 ## The observation
 
@@ -85,6 +89,32 @@ The useful approximate conclusion is: **Japan appears to account for roughly hal
 ![Japan's registration-based estimate is equivalent to 54.6% of reported FY26 exports, with a conditional timing range of 50.5–58.8%; the rest of the world is the residual.](/images/articles/jimny-exports-ai-research/japan-export-estimate.svg)
 
 *This is a conditional registration-based shipment scenario, not an official destination breakdown. The range assumes the class-to-Nomade attribution and a ±3,000 timing adjustment. The rest-of-world range moves in the opposite direction.*
+
+## Australia: classify the three-door and five-door first
+
+Australia needs a different filter from Japan. Both Jimny body styles are imported, but **only the India-built five-door Jimny XL belongs in this five-door export estimate**.
+
+| Australian version | Doors | Wheelbase | Manufacturing origin for the Australian versions discussed | Treatment in this estimate |
+| --- | ---: | ---: | --- | --- |
+| Jimny / Jimny Lite and three-door editions | 3 | 2,250 mm | Japan | Exclude from Indian five-door volume |
+| Jimny XL | 5 | 2,590 mm | India | Include as the relevant five-door version |
+
+Suzuki Australia's own specification table distinguishes the three-door versions from the five-door XL and gives the wheelbases above. Both are 1,645 mm wide, so **the width-based classification clue used in Japan does not separate Australia's two body styles**. The useful distinction here is doors and manufacturing origin. [Suzuki Australia specifications](https://www.suzuki.com.au/vehicles/4x4/jimny/specifications/), [Australian-market manufacturing origins](https://www.carexpert.com.au/car-reviews/2024-suzuki-jimny-xl-review).
+
+The reported **7,027 Australian Jimny sales in calendar 2025 combines the nameplate**; it does not give a verified XL-only split. For an approximate five-door allocation, the arithmetic is:
+
+| Assumed five-door XL share | Approximate XL volume from 7,027 calendar-year sales |
+| --- | ---: |
+| 50% | ~3,500 |
+| **65% — central modelling assumption** | **~4,600** |
+| 75% | ~5,300 |
+| 80% | ~5,600 |
+
+This shows how a figure around **4,500–5,500** can arise, but it requires an assumption about the XL share. It is not a published VFACTS body-style breakdown. My central scenario below uses **7,027 × 65% = 4,568**, rounded to **4,600**.
+
+Two supply interruptions also complicate the mix: the three-door model's 2025 safety-rule transition left existing stock available for sale, while the XL had a separate stop-sale in July–August 2025. Neither event establishes the annual body-style split on its own. [Model-supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume).
+
+Finally, these are calendar-year sales, while the Indian denominator covers April 2025–March 2026 dispatches. The broader Australia sensitivity span of **about 3,000–6,500** below combines a 50–80% XL-share assumption with an additional ±15% period-and-stock factor. It is a conditional FY26 allocation scenario, not a directly measured import count.
 
 ## Approximate allocations for the other markets
 
