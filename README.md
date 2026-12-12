@@ -23,7 +23,11 @@ The initial implementation uses Astro 5 for compatibility with the installed Nod
 - Articles generate section listings, detail pages, homepage entries, RSS, and sitemap through the same publication filter.
 - The resume's Print resume button uses a print stylesheet; the browser can save a PDF.
 
-The configured canonical origin is `https://navsankhya.com`. Preview builds with `VERCEL_ENV=preview` have noindex metadata and disallow crawling.
+The configured canonical origin is `https://www.navsankhya.com`. Every `npm run build` runs focused SEO checks against all generated HTML pages, the sitemap, and robots.txt. Preview builds with `VERCEL_ENV=preview` have noindex metadata and disallow crawling.
+
+The repository does not configure domain redirects. In Vercel **Project Settings > Domains**, edit `navsankhya.com` and review **Redirect to Another Domain**: target `www.navsankhya.com` with **308 Permanent Redirect**. The `www.navsankhya.com` domain should serve the production deployment without redirecting back to the apex.
+
+Posts include `BlogPosting` JSON-LD, author information, publication/update dates, and article sharing metadata. The homepage includes `WebSite` JSON-LD. Social previews use the article cover when supplied, otherwise `public/images/social-default.png`; the generic card is omitted from article structured data. Article sitemap `lastmod` dates use `updatedAt` or `publishedAt`, never the build date. Build checks also validate unique titles/descriptions, structured data consistency, sharing images, and local page/image links.
 
 ## Contact form setup
 

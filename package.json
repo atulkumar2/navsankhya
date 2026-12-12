@@ -7,6 +7,7 @@
     "dev": "astro dev --host 127.0.0.1",
     "check": "astro check",
     "build": "astro build",
+    "postbuild": "node --test tests/seo-build.test.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "test": "node --test tests/publication.test.mjs"
   },

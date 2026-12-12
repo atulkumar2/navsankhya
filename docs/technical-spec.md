@@ -40,11 +40,11 @@ These commands are implementation targets; they do not run until application fil
 
 ## SEO and discovery
 
-- Set the production site origin to `https://navsankhya.com` for canonical URLs.
+- Set the production site origin to `https://www.navsankhya.com` for canonical URLs.
 - Supply unique page titles, descriptions, language, and Open Graph metadata.
 - Generate sitemap and RSS from eligible content only, with absolute production URLs.
 - Article feed entries include section-qualified routes to avoid cross-section slug collisions.
-- Decide the preferred apex/www hostname before launch and redirect the alternate hostname.
+- Use www as the canonical hostname and redirect the apex domain to www in Vercel Domains settings.
 - Preview deployments should be excluded from indexing; localhost stays local.
 
 ## Performance and privacy
