@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+<title id="title">Japan: roughly half of reported FY26 Jimny exports</title>
+<desc id="desc">Japan's central scenario is 39,432 vehicles, or 54.6 percent of 72,209 reported exports. Its conditional timing range is 36,432 to 42,432, or 50.5 to 58.8 percent. The rest of the world is the residual: 45.4 percent centrally and 41.2 to 49.5 percent under the same assumptions. These are not official destination shipment shares.</desc>
+<rect width="1000" height="490" rx="16" fill="#faf8ff"/>
+<g font-family="Arial, sans-serif" fill="#29223e">
+<text x="40" y="48" font-size="26" font-weight="700">Japan: roughly half of FY26 Jimny exports</text>
+<text x="40" y="79" font-size="17" fill="#625b73">Registration-based shipment scenario · denominator: 72,209 reported exports</text>
+<text x="40" y="126" font-size="17" font-weight="700">Japan</text>
+<text x="40" y="152" font-size="16">~39,400 vehicles</text>
+<text x="40" y="222" font-size="17" font-weight="700">Rest of world</text>
+<text x="40" y="248" font-size="16">~32,800 vehicles</text>
+<g stroke="#ddd7e8" stroke-width="1">
+<path d="M240 112V273 M440 112V273 M640 112V273 M840 112V273"/>
+</g>
+<rect x="240" y="119" width="546.08" height="35" rx="4" fill="#7953c5"/>
+<rect x="240" y="215" width="453.92" height="35" rx="4" fill="#8b8797"/>
+<g stroke="#2d233f" stroke-width="3">
+<path d="M744.5 169H827.6 M744.5 162V176 M827.6 162V176"/>
+<path d="M652.4 265H735.5 M652.4 258V272 M735.5 258V272"/>
+</g>
+<text x="805" y="144" font-size="20" font-weight="700">54.6%</text>
+<text x="711" y="240" font-size="20" font-weight="700">45.4%</text>
+<g font-size="15" fill="#625b73" text-anchor="middle">
+<text x="240" y="301">0%</text><text x="440" y="301">20%</text><text x="640" y="301">40%</text><text x="840" y="301">60%</text>
+</g>
+<text x="40" y="345" font-size="17" font-weight="700">Japan timing sensitivity: 36,400–42,400 vehicles (50.5–58.8%)</text>
+<text x="40" y="377" font-size="16">Bars: central scenario. Whiskers: assumed ±3,000 net stock-and-transit adjustment.</text>
+<text x="40" y="405" font-size="16">Assumes Suzuki small-class imported registrations predominantly represent Nomade.</text>
+<text x="40" y="433" font-size="16" font-weight="700">Not official destination shares or statistical confidence intervals.</text>
+<text x="40" y="463" font-size="14" fill="#625b73">Sources: JAIA monthly reports, Apr 2025–Mar 2026; reported FY26 exports. Method and links in article.</text>
+</g></svg>

@@ -1,7 +1,8 @@
 ---
 title: "Reverse-Engineering the Suzuki Jimny’s Global Export Numbers (With a Little Help from AI)"
-description: "A personal AI research experiment follows Jimny exports across public records—and discovers why registrations, shipments and plausible estimates need different labels."
+description: "An AI-assisted experiment estimates Japan near half of FY26 Jimny exports, then models the other markets with explicit assumptions and uncertainty."
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-12"
 type: experiment
 tags: [ai-research, data-analysis, automotive, supply-chain, curiosity, experiments]
 draft: false
@@ -9,96 +10,122 @@ draft: false
 
 ## The observation
 
-On Indian roads, the five-door Suzuki Jimny still feels like a niche sight to me. That made its overseas story especially interesting: how could a vehicle that seemed relatively uncommon at home have such a large international footprint?
+On Indian roads, the five-door Suzuki Jimny still feels like a niche sight to me. Its overseas story made me curious: how could a vehicle that seemed relatively uncommon at home have such a large international footprint?
 
-Maruti Suzuki’s January 2025 announcement identifies **Gurugram, Haryana, as the exclusive manufacturing location for the five-door Jimny**. Its October 2025 announcement says cumulative five-door exports had exceeded **100,000 units**, reaching more than 100 countries. Those are manufacturer-confirmed facts. [Maruti: Japan debut](https://www.marutisuzuki.com/corporate/media/press-releases/2025/january/made-in-india-jimny-5-door-debuts-in-japan), [Maruti: export milestone](https://www.marutisuzuki.com/corporate/media/press-releases/2025/october/maruti-suzuki-jimny-5-door-indias-top-4x4-suv-for-global-markets).
+Maruti Suzuki identifies **Gurugram, Haryana, as the exclusive manufacturing location for the five-door Jimny**. By October 2025, cumulative five-door exports had exceeded **100,000 units**, reaching more than 100 countries. [Maruti: Japan debut](https://www.marutisuzuki.com/corporate/media/press-releases/2025/january/made-in-india-jimny-5-door-debuts-in-japan), [Maruti: export milestone](https://www.marutisuzuki.com/corporate/media/press-releases/2025/october/maruti-suzuki-jimny-5-door-indias-top-4x4-suv-for-global-markets).
 
-The milestone announcement also names Japan, Mexico, Australia, South Africa and Chile as the top five export countries. It lists them in that sequence, but does **not explicitly assign numbered ranks, provide country volumes, or identify that list as the final FY26 ranking**. I cannot safely turn the sequence into constraints such as “Mexico must have received more than Australia.”
+My starting material came from a Google AI conversation. I wanted an **approximate answer with an explainable method**, even if exact country dispatch figures were unavailable.
 
-## The question
+The revised calculation points to **about 39,400 Japanese registrations attributable to the five-door as a working proxy**. Against reported FY26 Jimny exports of 72,209, that is equivalent to **about 55%**. With an illustrative allowance for shipment timing, my Japan dispatch scenario is **roughly 36,400–42,400 vehicles, or 50–59%**. This is conditional on the assumptions below, not an official country export total.
 
-My starting material came from Google AI. It included a striking figure: **72,209 Jimny exports in FY 2025–26**, with Japan supposedly accounting for nearly 58% of them.
+The other markets require stronger assumptions. I show their approximate allocations separately so the numerical answer remains useful without presenting every number as equally well established.
 
-I wanted to know two things:
+*Research checked on 12 December 2026. FY26 means 1 April 2025–31 March 2026; calendar 2025 means 1 January–31 December 2025.*
 
-1. How many Indian-built Jimnys went to Japan, and how was the rest distributed?
-2. Could an AI assistant help triangulate an answer that was not available in a single company disclosure?
+## The question and the prompt progression
 
-This became a small detective exercise. The useful result was a better understanding of both the export story and the limits of the calculation.
+I wanted to know how many Indian-built Jimnys went to Japan, how the remaining exports might be distributed, and whether AI could help reconstruct an answer from scattered records.
 
-*Research checked on 12 December 2026. Here, FY26 means 1 April 2025–31 March 2026; calendar 2025 means 1 January–31 December 2025.*
-
-## The prompt progression
-
-These are the prompts preserved from my supplied research narrative. The explanations below reflect the subsequent fact-check, rather than treating every initial AI answer as established evidence.
+These are the four prompts preserved from my research conversation:
 
 > **Prompt 1:** “suzuki jimny export markets”
 
-This established the overseas footprint and gave us a manufacturer announcement to anchor the investigation.
+This established the international footprint and located the manufacturer's export milestone.
 
 > **Prompt 2:** “Numbers for top 5 countries”
 
-Here we reached the disclosure gap. Naming five leading destinations is useful, but it does not supply their individual volumes or shares. I also cannot infer that the figures are confidential simply because I did not find them published.
+Maruti names Japan, Mexico, Australia, South Africa and Chile as five leading Jimny export countries in its October 2025 announcement. It does not supply individual volumes or explicitly number their ranks. I use these as five important markets without forcing their FY26 estimates into that sequence.
 
 > **Prompt 3:** “That's what will give numbers. Local sales”
 
-This changed the angle: examine destination-market records through JAIA in Japan, VFACTS in Australia, and potentially INEGI in Mexico, naamsa in South Africa and ANAC in Chile. Those are research leads. They become evidence for this particular question only when their records identify the five-door version and the relevant period.
+This changed the search from what left India to what destination markets recorded: JAIA in Japan, VFACTS in Australia, INEGI in Mexico, naamsa-related reporting in South Africa and ANAC in Chile.
 
 > **Prompt 4:** “You can take japan and India export figures, japan and india production figures, their import figures and then get numbers”
 
-The manufacturing constraint was helpful: the five-door is made in India. But my original draft took a further step that the constraint does not justify. **An Indian production origin does not make Japanese registrations an exact counter of Indian export dispatches in the same year.**
+The manufacturing constraint helped: Japan does not manufacture the five-door. The next task was to identify a reasonable model proxy and allow for the gap between exports and registrations. That produces a working estimate; it does not make the two records identical.
 
-## Checking the FY26 anchor
+## Anchor the global total
 
-The **72,209** figure is consistently reported in automotive and business coverage. The New Indian Express reports it as FY26 Jimny dispatches, while The Financial Express cites SIAM data and places Jimny second among India’s exported passenger-vehicle models, behind Fronx. [New Indian Express](https://www.newindianexpress.com/amp/story/business/2026/May/07/fronx-jimny-top-indias-car-exports-in-fy26-maruti-accounts-for-half-of-total-shipments), [Financial Express](https://www.financialexpress.com/auto/car-news/new-high-for-india-made-car-exports/4289263/lite/).
+Business and automotive reporting gives **72,209 Jimny export dispatches in FY26**, placing it second among India's exported passenger-vehicle models behind Fronx. I use that reported figure as the denominator. I have not independently obtained the primary model-level dispatch table, so this is not a separately audited five-door-only total. [New Indian Express](https://www.newindianexpress.com/amp/story/business/2026/May/07/fronx-jimny-top-indias-car-exports-in-fy26-maruti-accounts-for-half-of-total-shipments), [Financial Express](https://www.financialexpress.com/auto/car-news/new-high-for-india-made-car-exports/4289263/lite/).
 
-I did not locate a publicly accessible primary model-level table independently confirming that precise number. It therefore remains **reported FY26 Jimny exports**, rather than a primary-source-verified five-door total in this article. That distinction also avoids assuming that every dataset labelled simply “Jimny” necessarily isolates one body style.
+Maruti's own FY26 announcement confirms over 4.47 lakh exports across its portfolio and includes Jimny among its leading exported models, but does not publish its destination split. [Maruti: FY26 exports](https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-exports-surge-over-34-to-reach-an-all-time-high-of-4-47-lakh-vehicles-in-fy-2025-26).
 
-Maruti’s own FY26 export announcement confirms over 4.47 lakh exports across its portfolio and names Fronx and Jimny among its leading exported models. It does not give the Jimny’s exact annual volume or a country breakdown. [Maruti: FY26 exports](https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-exports-surge-over-34-to-reach-an-all-time-high-of-4-47-lakh-vehicles-in-fy-2025-26).
+## Japan: a classification clue becomes an estimate
 
-## Japan: a useful lead, with a classification trap
+Suzuki announced the Nomade on **30 January 2025**, with Japanese sales launching on **3 April 2025**. The distinction matters when selecting the reporting period. [Suzuki launch announcement](https://www.globalsuzuki.com/globalnews/2025/0130.html).
 
-The Japan timeline needs care. Suzuki announced the Nomade on **30 January 2025**, with its Japanese sales launch set for **3 April 2025**. January unveiling and April retail launch are different events. [Suzuki launch announcement](https://www.globalsuzuki.com/globalnews/2025/0130.html).
+JAIA's monthly reports divide Suzuki imported passenger-car registrations into **ordinary** and **small** vehicle classes. These are class totals, not rows explicitly named Jimny Nomade. However, there is a reason to investigate the small-car column as a proxy:
 
-JAIA publishes **new registrations of imported vehicles**. Its “vehicle name” tables include brands; a row labelled Suzuki is not a Jimny-only row. JAIA’s public model-ranking series, meanwhile, is described as covering foreign manufacturers’ top 20 models. It cannot simply be cited as a published Nomade model count. [JAIA statistics catalogue](https://www.jaia-jp.org/ja/stats/).
+- Nomade is 1,645 mm wide, whereas Fronx is 1,765 mm wide and e Vitara is 1,800 mm wide. The latter two exceed the small-car class's 1,700 mm width limit. [Nomade specifications](https://www.suzuki.co.jp/car/accessory/webbook/jimny_nomade/data/all_page.pdf), [Fronx specifications](https://www.suzuki.co.jp/car/fronx/asset/pdf/detail/detail.pdf), [e Vitara specifications](https://www.suzuki.co.jp/suzuki_digital_library/1_auto/evitara.html), [vehicle classifications](https://www.airia.or.jp/info/system/02.html).
+- Japanese automotive publication Best Car explicitly attributes September's 3,999, October's 4,240 and January–March's 5,254, 5,256 and 5,388 registrations to Nomade. These match JAIA's Suzuki small-car column, corroborating the attribution for those months. [Best Car, 7 May 2026](https://bestcarweb.jp/feature/column/1507948).
 
-There is a more interesting clue in the detailed monthly tables. In September 2025, Suzuki had **6,027** imported passenger-car registrations: **2,028 ordinary-class** and **3,999 small-class** vehicles. The original draft’s September figure of 3,999 matches that *class column*. It is not a row labelled Jimny Nomade. A model attribution would require checking which Suzuki imports qualify for that class, including any other or parallel imports. [JAIA September 2025, page 4](https://www.jaia-jp.org/cms/wp-content/uploads/202509NewCarNews.pdf).
+My **working assumption** is that this column predominantly represents Nomade throughout FY26. Other or parallel Suzuki small-car imports could contaminate it; a model-level record would resolve that uncertainty. I do not assign Suzuki's entire imported-car total to Jimny.
 
-The official FY report records **57,360 Suzuki imported passenger-car registrations** for April 2025–March 2026. That is a brand total. Maruti also supplies Fronx and e Vitara to Japan, so assigning the entire Suzuki total to Jimny would be wrong. [JAIA FY2025 report, page 4](https://www.jaia-jp.org/cms/wp-content/uploads/2025FY_NewCarNews.pdf), [Maruti: three-model Japan export portfolio](https://www.marutisuzuki.com/corporate/media/press-releases/2026/september/made-in-india-jimny-fronx-and-e-vitara-together-drive-1-lakh-exports-to-japan).
+I checked all twelve monthly JAIA reports:
 
-The supplied H1 figure of 12,783, Q3 estimate of about 13,000 and Q4 figure of 15,898 have **not been established here as model-specific Nomade registrations**. Consequently, their approximate 41,500 sum and the claimed 58% export share are not verified results.
+| Period | Monthly Suzuki small-class registrations used as the Nomade proxy | Subtotal |
+| --- | --- | ---: |
+| Apr–Sep 2025 | 2,524 + 1,779 + 2,787 + 1,622 + 72 + 3,999 | 12,783 |
+| Oct–Dec 2025 | 4,240 + 3,049 + 3,462 | 10,751 |
+| Jan–Mar 2026 | 5,254 + 5,256 + 5,388 | 15,898 |
+| **FY26** | **Sum of the twelve class figures** | **39,432** |
 
-Even a correctly isolated registration count would need an inventory bridge. Vehicles may leave India before the fiscal year begins and be registered during it, or leave before year-end and be registered afterward. Shipping, customs clearance and dealer stock all create timing differences. A booking is another separate measure; it cannot be counted as a delivered vehicle.
+Primary monthly reports, page 4: [Apr](https://www.jaia-jp.org/cms/wp-content/uploads/202504NewCarNews.pdf), [May](https://www.jaia-jp.org/cms/wp-content/uploads/202505NewCarNews.pdf), [Jun](https://www.jaia-jp.org/cms/wp-content/uploads/202506NewCarNews.pdf), [Jul](https://www.jaia-jp.org/cms/wp-content/uploads/202507NewCarNews.pdf), [Aug](https://www.jaia-jp.org/cms/wp-content/uploads/202508NewCarNews.pdf), [Sep](https://www.jaia-jp.org/cms/wp-content/uploads/202509NewCarNews.pdf), [Oct](https://www.jaia-jp.org/cms/wp-content/uploads/202510NewCarNews.pdf), [Nov](https://www.jaia-jp.org/cms/wp-content/uploads/202511NewCarNews.pdf), [Dec](https://www.jaia-jp.org/cms/wp-content/uploads/202512NewCarNews.pdf), [Jan](https://www.jaia-jp.org/cms/wp-content/uploads/202601NewCarNews.pdf), [Feb](https://www.jaia-jp.org/cms/wp-content/uploads/202602NewCarNews.pdf), [Mar](https://www.jaia-jp.org/cms/wp-content/uploads/202603NewCarNews.pdf).
 
-## Australia: the period and body style both matter
+This corrects a shortcut in the Google AI draft: October–December was estimated at about 13,000. The reports give **10,751**, bringing the annual proxy to **39,432**, rather than about 41,500.
 
-The draft’s **7,027 Jimny sales in calendar 2025** is corroborated by VFACTS-based industry reporting. That reporting places Jimny fourth in the light-SUV segment for the year; it is not a rank among Indian Jimny export destinations. I did not obtain the primary December 2025 model table, so I label this number as secondary corroboration. [VFACTS-based full-year report](https://drivingenthusiast.com.au/2026/01/vfacts-december-2025-new-car-sales-results-for-australia/).
+### From registrations to approximate shipments
 
-A calendar-year Jimny total does not isolate the India-built five-door XL. I found no primary support for the draft’s assertion that XL represented 65–75% of the total. Applying that assumption and calling the result an FY26 export estimate would compound a body-style assumption, a period mismatch and an inventory mismatch.
+The baseline calculation is **39,432 ÷ 72,209 = 54.6%**. It compares a registration proxy with a dispatch total. It becomes a shipment-share estimate only if the model attribution holds and the net change in Japanese stock and vehicles in transit is small.
 
-VFACTS reports sales rather than Indian export dispatches. FCAI’s own terms caution that reported sales can include distributor or dealer purchases. Describing these unconditionally as end-customer registrations would overstate what the measure establishes. [FCAI reporting terms](https://www.fcai.com.au/wp-content/uploads/2024/04/vfacts_report_order_form_2024.pdf).
+To show sensitivity, I allow an **illustrative net stock-and-transit adjustment of ±3,000 vehicles**, close to one month at the annual average registration pace. This gives **36,432–42,432 vehicles**, or **50.5–58.8%**. The adjustment is an assumption, not measured inventory data or a statistical confidence bound. Larger stock changes or material numbers of other models in the proxy could put the result outside this range.
 
-## What percentage breakdown can I defend?
+The useful approximate conclusion is: **Japan appears to account for roughly half of FY26 Jimny exports, with a working centre near 55%.** The corresponding rest-of-world pool is about **32,800 vehicles** at the baseline, or **29,800–35,800** under that timing assumption.
 
-**No numerical country-share estimate passed these checks.** The following table makes the missing evidence visible rather than filling it with plausible numbers. The denominator would need to be a verified, consistently scoped FY26 five-door dispatch total; each numerator would need destination dispatches on the same basis.
+![Japan's registration-based estimate is equivalent to 54.6% of reported FY26 exports, with a conditional timing range of 50.5–58.8%; the rest of the world is the residual.](/images/articles/jimny-exports-ai-research/japan-export-estimate.svg)
 
-| Market named by Maruti in October 2025 | Defensible FY26 export-share estimate | Why a percentage is withheld |
-| --- | --- | --- |
-| Japan | Not established | Model attribution and dispatch-to-registration inventory bridge are missing |
-| Mexico | Not established | No verified comparable five-door destination-dispatch series obtained |
-| Australia | Not established | Calendar-year all-Jimny sales do not isolate FY26 five-door dispatches |
-| South Africa | Not established | No verified comparable five-door destination-dispatch series obtained |
-| Chile | Not established | No verified comparable five-door destination-dispatch series obtained |
-| All other destinations | Not established | Cannot calculate a residual from unsupported country estimates |
+*This is a conditional registration-based shipment scenario, not an official destination breakdown. The range assumes the class-to-Nomade attribution and a ±3,000 timing adjustment. The rest-of-world range moves in the opposite direction.*
 
-There is deliberately no percentage chart: a pie or bar chart would give unsupported allocations visual authority. “Not established” does not mean zero.
+## Approximate allocations for the other markets
 
-For the same reason, I have withdrawn the original ranges for Mexico, South Africa, Chile and the remaining markets. Their uncertainty is not a measurable confidence interval; the inputs needed to justify the ranges are missing. I have also removed the implied production total of about 77,700. Exports plus domestic wholesales measure dispatches; production additionally depends on changes in manufacturer inventory. The rough domestic-sales average in the supplied draft is not an audited annual production input.
+Local nameplate totals provide scale, even when they combine three- and five-door vehicles. For calendar 2025:
 
-## What I learned from the experiment
+| Market | All-Jimny local sales | Source and limitation |
+| --- | ---: | --- |
+| Mexico | 7,994 | [INEGI-derived compilation](https://cuantocostaba.com/suzuki/jimny/2025/); secondary source, no reliable five-door split |
+| Australia | 7,027 | [VFACTS-based full-year reporting](https://drivingenthusiast.com.au/2026/01/vfacts-december-2025-new-car-sales-results-for-australia/); combined nameplate |
+| South Africa | 3,526 | [Cars.co.za annual model-sales reporting](https://www.cars.co.za/motoring-news/south-africas-best-selling-ladder-frame-suvs-in-2025/332861/); explicitly both body styles |
+| Chile | 3,011 | [ANAC December 2025 model ranking, page 15](https://www.anac.cl/wp-content/uploads/2026/01/12-ANAC-Mercado-Automotor-Diciembre-2025.pdf); nameplate, not verified five-door-only sales |
 
-The international manufacturing story survives scrutiny: Gurugram supplies a five-door model with a documented export footprint across more than 100 countries. That is a meaningful perspective beyond how often I happen to see one on Indian roads. It does not, by itself, establish plant profitability or economies of scale.
+These are **calendar-year sales inputs**, not FY26 export measurements. I found no evidence establishing the earlier draft's “65–75% five-door share” as an industry statistic. Australia also sold existing three-door stock during its model transition, so a supply pause does not establish a clean body-style split. [Australia supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume).
 
-The AI lesson became more valuable when the neat answer fell apart. My prompts improved the search by introducing local records, manufacturing origin and accounting constraints. The next step was to challenge the joins between those records: brand versus model, three-door versus five-door, calendar versus fiscal year, and registration versus dispatch.
+### A transparent allocation scenario
 
-AI helped me formulate a research method. Verification determined which conclusions that method could actually support. To finish the country-share calculation, I would need destination-level five-door dispatch records, or model-specific registrations reconciled with opening stock, closing stock and vehicles in transit. Until then, the honest result is a documented export success with an unresolved country split.
+**Only Japan has a model-attribution argument tied to monthly import registrations. The four allocations below are illustrative scenarios, not independently established country export estimates.** They answer “what would the split look like under these assumptions?”
+
+For those four markets, the central scenario assumes five-doors represent **65% of all-Jimny sales**, and treats calendar-2025 sales as an unchanged-scale proxy for FY26 dispatches. The sensitivity calculation varies that share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. These are chosen modelling assumptions, not observed body-style shares or measured stock adjustments.
+
+**Formula:** country scenario = calendar-2025 all-Jimny sales × assumed five-door share × period-and-stock multiplier. Japan uses the separate JAIA method. Other destinations are the residual against 72,209.
+
+| Destination | Central scenario, vehicles (rounded) | Share of reported total | Sensitivity span, vehicles (rounded) | Basis |
+| --- | ---: | ---: | ---: | --- |
+| Japan | **39,400** | **54.6%** | **36,400–42,400** | Registration proxy and assumed timing adjustment |
+| Mexico | ~5,200 | 7.2% | ~3,400–7,400 | Sales × assumed body-style and timing factors |
+| Australia | ~4,600 | 6.3% | ~3,000–6,500 | Sales × assumed body-style and timing factors |
+| South Africa | ~2,300 | 3.2% | ~1,500–3,200 | Sales × assumed body-style and timing factors |
+| Chile | ~2,000 | 2.7% | ~1,300–2,800 | Sales × assumed body-style and timing factors |
+| All other destinations | ~18,800 | 26.0% | ~9,900–26,600 | Residual, not independently measured |
+
+*Percentages use unrounded calculations; rounded vehicle figures need not add exactly to 72,209. Sensitivity endpoints are calculated before rounding. These are conditional spans, not confidence intervals, and do not prove a rank order. The residual's minimum uses all five named markets at their maximum assumptions, and vice versa; the ranges cannot be added independently.*
+
+This gives a reproducible numerical picture while exposing its weakest inputs. Japan's conclusion is better supported than the four assumed body-style allocations. Changing those assumptions can materially move the residual without changing the evidence for Japan. I have therefore charted only Japan versus the rest, rather than giving the speculative four-country split the appearance of a measured pie chart.
+
+## What I learned
+
+The useful result is more than “we could find nothing.” **A registration-based reconstruction puts Japan near 39,400 vehicles, equivalent to about 55% of reported FY26 exports.** A conditional shipment scenario of roughly 36,400–42,400 makes timing uncertainty visible. The remaining countries can be explored through an explicit allocation model, with lower confidence.
+
+The manufacturing story also remains compelling: a five-door model made in Gurugram serves more than 100 countries. Exports plus domestic wholesales measure dispatches; they do not independently establish production without a manufacturer-stock adjustment. I did not need an invented plant-output total to calculate the export residual.
+
+For me, this is the value of iterative prompting. The questions moved the investigation from corporate disclosures to local records, then to manufacturing boundaries and vehicle classifications. Checking the monthly figures improved the approximation; spelling out the assumptions made it usable without pretending to have Maruti's internal destination ledger.
+
+*Revision note: this version adds the monthly JAIA reconstruction, a conditional Japan estimate and a separately labelled allocation scenario. It replaces both the original unqualified 58% claim and the earlier revision that withheld all numerical estimates.*
