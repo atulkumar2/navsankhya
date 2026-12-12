@@ -103,13 +103,17 @@ Suzuki Australia's own specification table distinguishes the three-door versions
 
 The reported **7,027 Australian Jimny sales in calendar 2025 combines the nameplate**; it does not give a verified XL-only split.
 
-**A useful independent estimate is roughly 50:50 between three-door and five-door Jimnys in Australia.** Team Ghetto Racing bases this on its examination of VIN and registration data, supported by the pattern of combined sales around the five-door's introduction and the later three-door supply interruption. This is an enthusiast analysis, not a Suzuki or VFACTS published body-style breakdown, and it does not establish an exact calendar-2025 or FY26 split. [Australian Jimny history: sales figures](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/history/gen4/), [VIN-data methodology](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/buying/vins/).
+**The roughly 50:50 mix has support from Suzuki Australia commentary reported in 2024, as well as independent analysis.** In a **4 June 2024 CarExpert interview**, Michael Pachota, general manager of Suzuki Australia's automotive division, described the Jimny and Jimny XL mix as around 50:50. This is direct reporting of a named company representative's commentary, rather than an anonymous assumption. [CarExpert interview](https://www.carexpert.com.au/car-news/the-latest-on-suzuki-jimny-wait-times-in-australia-2).
+
+The **5 December 2024 Team-BHP post #26** also relays a report attributing approximately equal demand for the Japanese three-door and Indian five-door to Suzuki Australia. It provided a useful lead for tracing the claim. [Team-BHP Australia thread](https://www.team-bhp.com/forum/international-automotive-scene/262795-made-india-maruti-jimny-fronx-headed-australia-2.html).
+
+Separately, Team Ghetto Racing estimates a similar mix from VIN and registration data. This is enthusiast analysis and offers corroboration. **Neither the 2024 company commentary nor that independent analysis establishes an audited calendar-2025 or FY26 split**: demand, orders, registrations and export dispatches can differ. [Australian Jimny history: sales figures](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/history/gen4/), [VIN-data methodology](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/buying/vins/).
 
 I therefore use **50% as Australia's working five-door share**, replacing the earlier unsupported 65% central assumption. Applying that approximate mix to calendar-2025 sales gives **7,027 × 50% ≈ 3,500 India-built five-door XLs**. The other shares remain sensitivity examples:
 
 | Assumed five-door XL share | Approximate XL volume from 7,027 calendar-year sales |
 | --- | ---: |
-| **50% — working assumption informed by the independent analysis** | **~3,500** |
+| **50% — working assumption informed by company commentary and independent analysis** | **~3,500** |
 | 65% — higher-XL scenario | ~4,600 |
 | 75% | ~5,300 |
 | 80% | ~5,600 |
@@ -139,7 +143,7 @@ These are **calendar-year sales inputs**, not FY26 export measurements. I found 
 
 **Only Japan has a model-attribution argument tied to monthly import registrations. The four allocations below are illustrative scenarios, not independently established country export estimates.** They answer “what would the split look like under these assumptions?”
 
-The central scenario uses **50% five-doors for Australia**, informed by the independent VIN-based analysis, and an illustrative **65% for Mexico, South Africa and Chile**. It treats calendar-2025 sales as an unchanged-scale proxy for FY26 dispatches. The sensitivity calculation varies that share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. These remain modelling assumptions, not verified body-style shares for the target year or measured stock adjustments.
+The central scenario uses **50% five-doors for Australia**, informed by the reported 2024 Suzuki commentary and the independent VIN-based analysis, and an illustrative **65% for Mexico, South Africa and Chile**. It treats calendar-2025 sales as an unchanged-scale proxy for FY26 dispatches. The sensitivity calculation varies that share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. These remain modelling assumptions, not verified body-style shares for the target year or measured stock adjustments.
 
 **Formula:** country scenario = calendar-2025 all-Jimny sales × assumed five-door share × period-and-stock multiplier. Japan uses the separate JAIA method. Other destinations are the residual against 72,209.
 
@@ -204,12 +208,14 @@ Each linked report's Japanese-manufacturer passenger-car table on page 4 supplie
 
 ### Industry reporting and independent analysis
 
-Team Ghetto Racing's 50:50 body-style estimate is independent enthusiast research. Its VIN-methodology page explains the underlying approach; neither page establishes an audited FY26 export split.
+CarExpert's June 2024 interview directly reports a named Suzuki Australia representative's approximate mix. The Team-BHP post is a secondary lead to related reporting. Team Ghetto Racing provides separate enthusiast analysis and VIN methodology. These support the working 50:50 assumption, but do not establish an audited FY26 export split.
 
 - [New Indian Express](https://www.newindianexpress.com/amp/story/business/2026/May/07/fronx-jimny-top-indias-car-exports-in-fy26-maruti-accounts-for-half-of-total-shipments)
 - [Financial Express](https://www.financialexpress.com/auto/car-news/new-high-for-india-made-car-exports/4289263/lite/)
 - [Best Car, 7 May 2026](https://bestcarweb.jp/feature/column/1507948)
 - [Australian-market manufacturing origins](https://www.carexpert.com.au/car-reviews/2024-suzuki-jimny-xl-review)
+- [CarExpert interview with Michael Pachota, 4 June 2024](https://www.carexpert.com.au/car-news/the-latest-on-suzuki-jimny-wait-times-in-australia-2)
+- [Team-BHP Australia thread, 5 December 2024 post #26](https://www.team-bhp.com/forum/international-automotive-scene/262795-made-india-maruti-jimny-fronx-headed-australia-2.html)
 - [Australian Jimny history: sales figures](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/history/gen4/)
 - [VIN-data methodology](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/buying/vins/)
 - [Model-supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume)
