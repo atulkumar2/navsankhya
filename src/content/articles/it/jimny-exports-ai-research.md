@@ -101,18 +101,24 @@ Australia needs a different filter from Japan. Both Jimny body styles are import
 
 Suzuki Australia's own specification table distinguishes the three-door versions from the five-door XL and gives the wheelbases above. Both are 1,645 mm wide, so **the width-based classification clue used in Japan does not separate Australia's two body styles**. The useful distinction here is doors and manufacturing origin. [Suzuki Australia specifications](https://www.suzuki.com.au/vehicles/4x4/jimny/specifications/), [Australian-market manufacturing origins](https://www.carexpert.com.au/car-reviews/2024-suzuki-jimny-xl-review).
 
-The reported **7,027 Australian Jimny sales in calendar 2025 combines the nameplate**; it does not give a verified XL-only split. For an approximate five-door allocation, the arithmetic is:
+The reported **7,027 Australian Jimny sales in calendar 2025 combines the nameplate**; it does not give a verified XL-only split.
+
+**A useful independent estimate is roughly 50:50 between three-door and five-door Jimnys in Australia.** Team Ghetto Racing bases this on its examination of VIN and registration data, supported by the pattern of combined sales around the five-door's introduction and the later three-door supply interruption. This is an enthusiast analysis, not a Suzuki or VFACTS published body-style breakdown, and it does not establish an exact calendar-2025 or FY26 split. [Australian Jimny history: sales figures](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/history/gen4/), [VIN-data methodology](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/buying/vins/).
+
+I therefore use **50% as Australia's working five-door share**, replacing the earlier unsupported 65% central assumption. Applying that approximate mix to calendar-2025 sales gives **7,027 × 50% ≈ 3,500 India-built five-door XLs**. The other shares remain sensitivity examples:
 
 | Assumed five-door XL share | Approximate XL volume from 7,027 calendar-year sales |
 | --- | ---: |
-| 50% | ~3,500 |
-| **65% — central modelling assumption** | **~4,600** |
+| **50% — working assumption informed by the independent analysis** | **~3,500** |
+| 65% — higher-XL scenario | ~4,600 |
 | 75% | ~5,300 |
 | 80% | ~5,600 |
 
-This shows how a figure around **4,500–5,500** can arise, but it requires an assumption about the XL share. It is not a published VFACTS body-style breakdown. My central scenario below uses **7,027 × 65% = 4,568**, rounded to **4,600**.
+A figure around **4,500–5,500** requires a higher assumed XL share. The sourced 50:50 analysis instead supports a lower working baseline near **3,500**, while remaining an approximate mix that needs period and stock adjustments.
 
 Two supply interruptions also complicate the mix: the three-door model's 2025 safety-rule transition left existing stock available for sale, while the XL had a separate stop-sale in July–August 2025. Neither event establishes the annual body-style split on its own. [Model-supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume).
+
+I also checked whether Japan's three-door exports could isolate the Australian mix. Suzuki's public export release gives an all-model total, while the JAMA export selector separates vehicle categories rather than identifying Jimny. Neither checked source supplied the Jimny-specific Japan-to-Australia dispatch series needed for that subtraction. [Suzuki export release](https://www.globalsuzuki.com/globalnews/2026/0129.html), [JAMA export categories](https://jamaserv.jama.or.jp/newdb/exp4/exp4TpMkEntry.html).
 
 Finally, these are calendar-year sales, while the Indian denominator covers April 2025–March 2026 dispatches. The broader Australia sensitivity span of **about 3,000–6,500** below combines a 50–80% XL-share assumption with an additional ±15% period-and-stock factor. It is a conditional FY26 allocation scenario, not a directly measured import count.
 
@@ -133,7 +139,7 @@ These are **calendar-year sales inputs**, not FY26 export measurements. I found 
 
 **Only Japan has a model-attribution argument tied to monthly import registrations. The four allocations below are illustrative scenarios, not independently established country export estimates.** They answer “what would the split look like under these assumptions?”
 
-For those four markets, the central scenario assumes five-doors represent **65% of all-Jimny sales**, and treats calendar-2025 sales as an unchanged-scale proxy for FY26 dispatches. The sensitivity calculation varies that share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. These are chosen modelling assumptions, not observed body-style shares or measured stock adjustments.
+The central scenario uses **50% five-doors for Australia**, informed by the independent VIN-based analysis, and an illustrative **65% for Mexico, South Africa and Chile**. It treats calendar-2025 sales as an unchanged-scale proxy for FY26 dispatches. The sensitivity calculation varies that share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. These remain modelling assumptions, not verified body-style shares for the target year or measured stock adjustments.
 
 **Formula:** country scenario = calendar-2025 all-Jimny sales × assumed five-door share × period-and-stock multiplier. Japan uses the separate JAIA method. Other destinations are the residual against 72,209.
 
@@ -141,10 +147,10 @@ For those four markets, the central scenario assumes five-doors represent **65% 
 | --- | ---: | ---: | ---: | --- |
 | Japan | **39,400** | **54.6%** | **36,400–42,400** | Registration proxy and assumed timing adjustment |
 | Mexico | ~5,200 | 7.2% | ~3,400–7,400 | Sales × assumed body-style and timing factors |
-| Australia | ~4,600 | 6.3% | ~3,000–6,500 | Sales × assumed body-style and timing factors |
+| Australia | ~3,500 | 4.9% | ~3,000–6,500 | Sales × 50% working mix; period and stock assumptions |
 | South Africa | ~2,300 | 3.2% | ~1,500–3,200 | Sales × assumed body-style and timing factors |
 | Chile | ~2,000 | 2.7% | ~1,300–2,800 | Sales × assumed body-style and timing factors |
-| All other destinations | ~18,800 | 26.0% | ~9,900–26,600 | Residual, not independently measured |
+| All other destinations | ~19,800 | 27.4% | ~9,900–26,600 | Residual, not independently measured |
 
 *Percentages use unrounded calculations; rounded vehicle figures need not add exactly to 72,209. Sensitivity endpoints are calculated before rounding. These are conditional spans, not confidence intervals, and do not prove a rank order. The residual's minimum uses all five named markets at their maximum assumptions, and vice versa; the ranges cannot be added independently.*
 
@@ -158,4 +164,60 @@ The manufacturing story also remains compelling: a five-door model made in Gurug
 
 For me, this is the value of iterative prompting. The questions moved the investigation from corporate disclosures to local records, then to manufacturing boundaries and vehicle classifications. Checking the monthly figures improved the approximation; spelling out the assumptions made it usable without pretending to have Maruti's internal destination ledger.
 
-*Revision note: this version adds the monthly JAIA reconstruction, a conditional Japan estimate and a separately labelled allocation scenario. It replaces both the original unqualified 58% claim and the earlier revision that withheld all numerical estimates.*
+*Revision note: the Japan calculation uses the monthly JAIA reconstruction. Australia's central working mix now uses the independently estimated 50:50 split, replacing the earlier 65% assumption; its allocation and the residual have been recalculated. All country figures remain subject to the stated proxy, period and inventory limitations.*
+
+## Sources and methodology
+
+Sources were checked on 12 December 2026. Manufacturer and association records supply the published inputs; the allocation formulas, inventory allowances and sensitivity spans are this article's modelling choices. Secondary sources are identified below and should not be read as official destination-dispatch data.
+
+### Manufacturer, association and classification sources
+
+- [Maruti: Japan debut](https://www.marutisuzuki.com/corporate/media/press-releases/2025/january/made-in-india-jimny-5-door-debuts-in-japan)
+- [Maruti: export milestone](https://www.marutisuzuki.com/corporate/media/press-releases/2025/october/maruti-suzuki-jimny-5-door-indias-top-4x4-suv-for-global-markets)
+- [Maruti: FY26 exports](https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-exports-surge-over-34-to-reach-an-all-time-high-of-4-47-lakh-vehicles-in-fy-2025-26)
+- [Suzuki launch announcement](https://www.globalsuzuki.com/globalnews/2025/0130.html)
+- [Nomade specifications](https://www.suzuki.co.jp/car/accessory/webbook/jimny_nomade/data/all_page.pdf)
+- [Fronx specifications](https://www.suzuki.co.jp/car/fronx/asset/pdf/detail/detail.pdf)
+- [e Vitara specifications](https://www.suzuki.co.jp/suzuki_digital_library/1_auto/evitara.html)
+- [vehicle classifications](https://www.airia.or.jp/info/system/02.html)
+- [Suzuki Australia specifications](https://www.suzuki.com.au/vehicles/4x4/jimny/specifications/)
+- [Suzuki export release](https://www.globalsuzuki.com/globalnews/2026/0129.html)
+- [JAMA export categories](https://jamaserv.jama.or.jp/newdb/exp4/exp4TpMkEntry.html)
+- [ANAC December 2025 model ranking, page 15](https://www.anac.cl/wp-content/uploads/2026/01/12-ANAC-Mercado-Automotor-Diciembre-2025.pdf)
+
+### JAIA monthly registration reports
+
+Each linked report's Japanese-manufacturer passenger-car table on page 4 supplies the Suzuki small-class figure used in the Japan proxy. The columns classify registrations, rather than publishing a Jimny-only shipment count.
+
+- [Apr](https://www.jaia-jp.org/cms/wp-content/uploads/202504NewCarNews.pdf)
+- [May](https://www.jaia-jp.org/cms/wp-content/uploads/202505NewCarNews.pdf)
+- [Jun](https://www.jaia-jp.org/cms/wp-content/uploads/202506NewCarNews.pdf)
+- [Jul](https://www.jaia-jp.org/cms/wp-content/uploads/202507NewCarNews.pdf)
+- [Aug](https://www.jaia-jp.org/cms/wp-content/uploads/202508NewCarNews.pdf)
+- [Sep](https://www.jaia-jp.org/cms/wp-content/uploads/202509NewCarNews.pdf)
+- [Oct](https://www.jaia-jp.org/cms/wp-content/uploads/202510NewCarNews.pdf)
+- [Nov](https://www.jaia-jp.org/cms/wp-content/uploads/202511NewCarNews.pdf)
+- [Dec](https://www.jaia-jp.org/cms/wp-content/uploads/202512NewCarNews.pdf)
+- [Jan](https://www.jaia-jp.org/cms/wp-content/uploads/202601NewCarNews.pdf)
+- [Feb](https://www.jaia-jp.org/cms/wp-content/uploads/202602NewCarNews.pdf)
+- [Mar](https://www.jaia-jp.org/cms/wp-content/uploads/202603NewCarNews.pdf)
+
+### Industry reporting and independent analysis
+
+Team Ghetto Racing's 50:50 body-style estimate is independent enthusiast research. Its VIN-methodology page explains the underlying approach; neither page establishes an audited FY26 export split.
+
+- [New Indian Express](https://www.newindianexpress.com/amp/story/business/2026/May/07/fronx-jimny-top-indias-car-exports-in-fy26-maruti-accounts-for-half-of-total-shipments)
+- [Financial Express](https://www.financialexpress.com/auto/car-news/new-high-for-india-made-car-exports/4289263/lite/)
+- [Best Car, 7 May 2026](https://bestcarweb.jp/feature/column/1507948)
+- [Australian-market manufacturing origins](https://www.carexpert.com.au/car-reviews/2024-suzuki-jimny-xl-review)
+- [Australian Jimny history: sales figures](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/history/gen4/)
+- [VIN-data methodology](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/buying/vins/)
+- [Model-supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume)
+- [INEGI-derived compilation](https://cuantocostaba.com/suzuki/jimny/2025/)
+- [VFACTS-based full-year reporting](https://drivingenthusiast.com.au/2026/01/vfacts-december-2025-new-car-sales-results-for-australia/)
+- [Cars.co.za annual model-sales reporting](https://www.cars.co.za/motoring-news/south-africas-best-selling-ladder-frame-suvs-in-2025/332861/)
+
+### Photograph and licence
+
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_JC74_1.5_GLX_AllGrip_5dr_Celestial_Blue_Pearl_Metallic_01.jpg)
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
