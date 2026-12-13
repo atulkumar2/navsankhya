@@ -54,6 +54,20 @@ Business and automotive reporting gives **72,209 Jimny export dispatches in FY26
 
 Maruti's own FY26 announcement confirms over 4.47 lakh exports across its portfolio and includes Jimny among its leading exported models, but does not publish its destination split. [Maruti: FY26 exports](https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-exports-surge-over-34-to-reach-an-all-time-high-of-4-47-lakh-vehicles-in-fy-2025-26).
 
+## What Suzuki calls the Jimny in each market
+
+The India-built five-door is sold under different names. These are the names Suzuki and its distributors use in the five markets covered here.
+
+| Market | Three-door | Five-door |
+| --- | --- | --- |
+| [Japan](https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf#page=14) | Jimny (660 cc kei) and Jimny Sierra (1.5 L) | Jimny Nomade |
+| [Mexico](https://www.suzukislp.com.mx/) | Jimny 3-Door | Jimny 5-Door |
+| [Australia](https://www.suzuki.com.au/vehicles/4x4/jimny/specifications/) | Jimny and Jimny Lite | Jimny XL |
+| [South Africa](https://www.suzukiauto.co.za/cars/jimny-5-door) | Jimny / Jimny 3-door | Jimny 5 Door |
+| [Chile](https://www.suzuki.cl/media/3obetpmf/suzuki_nueva-jimny-3pplus5p_ficha-tecnica_web.pdf) | Jimny 3 Puertas | Jimny 5 Puertas |
+
+One naming trap: **XL** means the five-door in Australia, but in [Japan](https://www.suzuki.co.jp/release/a/2025/1015/) it is a trim of the three-door kei Jimny. For the export estimate, I use door count and manufacturing origin wherever the records provide them. A sales row that just says “Jimny” may combine variants.
+
 ## Japan: a classification clue becomes an estimate
 
 Suzuki sells three Jimny variants in Japan. Which one a report counts matters for the export estimate.
