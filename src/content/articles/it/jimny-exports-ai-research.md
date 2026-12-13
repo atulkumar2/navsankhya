@@ -2,7 +2,7 @@
 title: "Reverse-Engineering the Suzuki Jimny’s Global Export Numbers (With a Little Help from AI)"
 description: "An AI-assisted experiment estimates Japan near half of FY26 Jimny exports, then models the other markets with explicit assumptions and uncertainty."
 publishedAt: "2026-12-12"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 type: experiment
 tags: [ai-research, data-analysis, automotive, supply-chain, curiosity, experiments]
 draft: false
@@ -55,6 +55,18 @@ Business and automotive reporting gives **72,209 Jimny export dispatches in FY26
 Maruti's own FY26 announcement confirms over 4.47 lakh exports across its portfolio and includes Jimny among its leading exported models, but does not publish its destination split. [Maruti: FY26 exports](https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-exports-surge-over-34-to-reach-an-all-time-high-of-4-47-lakh-vehicles-in-fy-2025-26).
 
 ## Japan: a classification clue becomes an estimate
+
+Suzuki sells three Jimny variants in Japan. Which one a report counts matters for the export estimate.
+
+| Variant sold in Japan | Engine | Doors | Built in |
+| --- | --- | ---: | --- |
+| Jimny (kei) | 660 cc turbo | 3 | Kosai, Japan |
+| Jimny Sierra | 1.5 L | 3 | Kosai, Japan |
+| Jimny Nomade | 1.5 L | 5 | Gurugram, India |
+
+[Suzuki: specifications for Jimny and Sierra](https://www.suzuki.co.jp/release/a/2025/1015/), [Suzuki: Nomade specifications and production origins](https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf#page=14).
+
+The [Japan Automobile Dealers Association](https://www.jada.or.jp/files/libs/7919/202612031035378284.pdf) groups the Sierra and Nomade under one “Jimny” nameplate and excludes kei cars. A [separate kei sales series](https://www.zenkeijikyo.or.jp/statistics/tushokaku-12926) counts the 660 cc Jimny. Only the Nomade belongs in this estimate of India's five-door exports, so the combined Sierra–Nomade figure cannot be used on its own.
 
 Suzuki announced the Nomade on **30 January 2025**, with Japanese sales launching on **3 April 2025**. The distinction matters when selecting the reporting period. [Suzuki launch announcement](https://www.globalsuzuki.com/globalnews/2025/0130.html).
 
