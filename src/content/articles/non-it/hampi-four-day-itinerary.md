@@ -11,6 +11,13 @@ Hampi deserves more than a hurried weekend. The former capital of the Vijayanaga
 
 This is a suggested itinerary for four full sightseeing days, excluding the journey to and from Hampi.
 
+
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Hampi_chariot.jpg/1280px-Hampi_chariot.jpg" alt="Stone chariot at Vittala Temple" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  <figcaption>Stone chariot at Vittala Temple. Photo: <a href="https://commons.wikimedia.org/wiki/File:Hampi_chariot.jpg">Apadegal, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> (resized).</figcaption>
+</figure>
+
 ## At a glance
 
 | Day | Area | Highlights |
@@ -22,6 +29,12 @@ This is a suggested itinerary for four full sightseeing days, excluding the jour
 
 ## Day 1 — Anjanadri Hill and Vittala Temple
 
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Anjanadri.jpg/960px-Anjanadri.jpg" alt="Anjanadri Hill" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  <figcaption>Anjanadri Hill. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anjanadri.jpg">Aikyam265, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (resized).</figcaption>
+</figure>
+
+
 Begin early at [Anjanadri Hill](https://www.google.com/maps/search/?api=1&query=Anjanadri+Hill+Anegundi+Karnataka), traditionally associated with the birthplace of Hanuman. The climb offers sweeping views of the Tungabhadra valley and the boulder-strewn landscape associated with Kishkindha in the Ramayana.
 
 Explore Anegundi briefly before crossing to the southern side of the river. Visit [Malyavanta Raghunatha Swamy Temple](https://www.google.com/maps/search/?api=1&query=Malyavanta+Raghunatha+Temple+Hampi), associated in local tradition with Rama's stay during the monsoon.
@@ -31,6 +44,12 @@ Spend the afternoon at the [Vijaya Vittala Temple](https://www.google.com/maps/s
 Anjanadri lies across the river from the main monuments, so road travel can involve a substantial detour. Do not rely on a boat crossing without checking local conditions. If the day becomes rushed, move Vittala to Day 4.
 
 ## Day 2 — Virupaksha and the Sacred Centre
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Virupaksha_Temple_Hampi.jpg/1280px-Virupaksha_Temple_Hampi.jpg" alt="Virupaksha Temple" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  <figcaption>Virupaksha Temple. Photo: <a href="https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_Hampi.jpg">Jirijindra, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> (resized).</figcaption>
+</figure>
+
 
 Start at the [Virupaksha Temple](https://www.google.com/maps/search/?api=1&query=Virupaksha+Temple+Hampi), an active place of worship dedicated to Shiva. Walk through the historic Hampi Bazaar and explore the nearby temple complexes.
 
@@ -45,6 +64,12 @@ Suggested sequence:
 The Sacred Centre is relatively compact, although walking between monuments can be tiring in the afternoon heat. Hemakuta is also a pleasant place to enjoy the landscape towards sunset, subject to access restrictions.
 
 ## Day 3 — The Royal Centre
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Hampi_-_Lotus_Mahal.jpg/1280px-Hampi_-_Lotus_Mahal.jpg" alt="Lotus Mahal" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  <figcaption>Lotus Mahal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Hampi_-_Lotus_Mahal.jpg">Ingo Mehling, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (resized).</figcaption>
+</figure>
+
 
 Dedicate most of the day to the remains of the imperial capital's administrative and ceremonial heart.
 
