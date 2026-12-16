@@ -46,6 +46,8 @@ Consider AWS and cloud computing more broadly. What began as an attractive propo
 
 ## The disruption cycle
 
+![A five-stage cycle showing how disruption can recreate complexity.](/images/articles/in-defence-of-inertia/disruption-cycle.svg)
+
 1. Declare the existing system obsolete.
 2. Sell simplicity and transformation.
 3. Drive adoption and dependency.
@@ -63,6 +65,8 @@ Society operates on a similar principle.
 Social inertia preserves relationships, traditions and institutions. Economic inertia allows businesses to survive temporary uncertainties. Institutional inertia protects organisations from every passing management fashion. Personal inertia enables individuals to honour commitments long after the initial enthusiasm has disappeared.
 
 A civilisation without inertia would be perpetually unstable.
+
+![Inertia provides continuity and resilience; innovation provides adaptation and discovery.](/images/articles/in-defence-of-inertia/inertia-and-innovation.svg)
 
 | Inertia | Innovation |
 | --- | --- |
