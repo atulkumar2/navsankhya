@@ -7,8 +7,6 @@ tags: [ai, leadership, workplace, software-engineering]
 draft: false
 ---
 
-*What happens when authority encounters intelligence that has no career to protect?*
-
 AI cannot be browbeaten into endorsing irrational fantasies quite the way human beings can. It draws upon far too vast a body of human knowledge to comfortably accommodate one individual's myopic worldview.
 
 It may well be a rude awakening for many whose careers have been built on Stalinist tactics — intimidating dissenters, manufacturing consensus, suppressing inconvenient facts and substituting authority for evidence.
