@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 730" role="img" aria-labelledby="title desc">
+  <title id="title">Hampi area and four-day route schematic</title>
+  <desc id="desc">North is up. Anjanadri and Anegundi are north of the Tungabhadra River. Virupaksha and Hemakuta are on the southern bank, with Vittala to the east. The Royal Centre and Kamalapura museum lie farther south; Malyavanta lies east. Hospet and Tungabhadra Dam are southwest. Numbered areas match the four sightseeing days; the arrows below show visiting order, not roads.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#665581" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="900" height="730" rx="20" fill="#faf8f3"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#27352e">
+    <text x="30" y="40" font-size="24" font-weight="700">Get your bearings: Hampi &amp; Kishkindha</text>
+    <text x="30" y="66" font-size="14" fill="#57645c">Area schematic · not to scale · arrows show visiting order, not roads</text>
+    <path d="M840 126V86m-7 9 7-9 7 9" stroke="#27352e" stroke-width="2" fill="none"/>
+    <text x="834" y="148" font-size="15">N</text>
+    <rect x="290" y="95" width="420" height="76" rx="12" fill="#e7efda" stroke="#a3b58b"/>
+    <text x="310" y="124" font-size="18" font-weight="700">Day 1 · North bank / Kishkindha</text>
+    <text x="310" y="151" font-size="16">Anjanadri Hill · Anegundi</text>
+    <path d="M20 200C180 165 280 250 450 213S720 178 880 220" fill="none" stroke="#b8dce7" stroke-width="30"/>
+    <text x="40" y="213" font-size="14" fill="#28566a">Tungabhadra River</text>
+    <rect x="40" y="265" width="330" height="86" rx="12" fill="#eee7fa" stroke="#b4a0cd"/>
+    <text x="60" y="294" font-size="18" font-weight="700">Day 2 · Sacred Centre</text>
+    <text x="60" y="321" font-size="16">Virupaksha · Hemakuta Hill</text>
+    <rect x="535" y="260" width="325" height="70" rx="12" fill="#e7efda" stroke="#a3b58b"/>
+    <text x="555" y="288" font-size="18" font-weight="700">Day 1 · Vittala Temple</text>
+    <text x="555" y="312" font-size="14">Southern bank, eastern cluster</text>
+    <rect x="535" y="355" width="325" height="70" rx="12" fill="#e7efda" stroke="#a3b58b"/>
+    <text x="555" y="383" font-size="18" font-weight="700">Day 1 · Malyavanta Hill</text>
+    <text x="555" y="407" font-size="14">Raghunatha Temple viewpoint</text>
+    <rect x="230" y="380" width="280" height="70" rx="12" fill="#fff0df" stroke="#c9a580"/>
+    <text x="250" y="408" font-size="18" font-weight="700">Day 3 · Royal Centre</text>
+    <text x="250" y="432" font-size="14">Royal Enclosure · Lotus Mahal</text>
+    <rect x="385" y="475" width="440" height="70" rx="12" fill="#e5edf8" stroke="#9baecb"/>
+    <text x="405" y="503" font-size="18" font-weight="700">Day 4 · Kamalapura</text>
+    <text x="405" y="527" font-size="15">Museum · KSTDC Mayura Bhuvaneshwari</text>
+    <rect x="40" y="475" width="310" height="70" rx="12" fill="#f0eee8" stroke="#bab6aa"/>
+    <text x="60" y="503" font-size="18" font-weight="700">Hospet / Hosapete</text>
+    <text x="60" y="527" font-size="15">Hotels · railway station · buses</text>
+    <text x="40" y="575" font-size="15">Southwest: TB Dam · KSTDC Mayura Vijayanagara</text>
+    <path d="M30 594H870" stroke="#d7d3ca"/>
+    <text x="30" y="621" font-size="16" font-weight="700">Day 1 route</text>
+    <g font-size="15">
+      <text x="30" y="650">Anjanadri / Anegundi</text>
+      <path d="M184 645H245" stroke="#665581" stroke-width="2" marker-end="url(#arrow)"/>
+      <text x="260" y="650">Road transfer around river</text>
+      <path d="M451 645H505" stroke="#665581" stroke-width="2" marker-end="url(#arrow)"/>
+      <text x="520" y="650">Malyavanta</text>
+      <path d="M607 645H665" stroke="#665581" stroke-width="2" marker-end="url(#arrow)"/>
+      <text x="680" y="650">Vittala</text>
+    </g>
+    <text x="30" y="689" font-size="14" fill="#57645c">Do not assume a direct car crossing between the two banks. Use live road directions.</text>
+    <text x="30" y="712" font-size="14" fill="#57645c">Days 2–4 stay on the southern side; detailed monument sequences follow in the article.</text>
+  </g>
+</svg>
