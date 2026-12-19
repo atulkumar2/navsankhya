@@ -2,22 +2,43 @@
 import Base from '../layouts/Base.astro';
 import ArticleList from '../components/ArticleList.astro';
 import { publishedArticles } from '../lib/content';
-const articles = (await publishedArticles()).slice(0, 4);
+const articles = await publishedArticles();
+const topicCounts = new Map<string, { label: string; count: number }>();
+for (const article of articles) {
+  const topics = new Set(article.data.tags.map(tag => tag.trim().toLowerCase().replace(/[-\s]+/g, ' ')).filter(Boolean));
+  for (const topic of topics) {
+    const existing = topicCounts.get(topic);
+    topicCounts.set(topic, { label: topic, count: (existing?.count ?? 0) + 1 });
+  }
+}
+const topics = [...topicCounts.entries()]
+  .sort((a, b) => b[1].count - a[1].count || a[0].localeCompare(b[0]))
+  .slice(0, 8);
 ---
 <Base title="Home" description="Atul Kumar's personal space for knowledge, technology, and hands-on experiments.">
-  <section class="hero wrap">
-    <div class="hero-copy"><p class="eyebrow"><span class="little-line"></span> THE PERSONAL NOTEBOOK OF ATUL KUMAR</p>
-      <h1>Always curious.<br />Still <em>exploring.</em></h1>
-      <p class="hero-description">Notes on technology, ideas beyond it, and what happens when curiosity turns into an experiment.</p>
-      <div class="hero-actions"><a class="button" href="#explore">Explore the notebook <span aria-hidden="true">↘</span></a><a class="text-link" href="/resume/">A little about me <span aria-hidden="true">↗</span></a></div>
+  <section class="home-intro wrap">
+    <p class="eyebrow">THE PERSONAL NOTEBOOK OF ATUL KUMAR</p>
+    <h1>Always curious. Still <em>exploring.</em></h1>
+    <p>Notes on technology, ideas beyond it, and hands-on experiments.</p>
+    <nav class="home-topics" aria-label="Explore the notebook">
+      <a href="#explore">Latest writing &darr;</a>
+      <a href="/it/">IT blog &nearr;</a>
+      <a href="/non-it/">Non-IT blog &nearr;</a>
+      <a href="/resume/">About me &nearr;</a>
+    </nav>
+  </section>
+  <section id="explore" class="wrap section-block home-writing">
+    <div class="section-heading"><h2>Latest writing</h2><span class="post-count" aria-live="polite" aria-atomic="true">{articles.length} {articles.length === 1 ? 'article' : 'articles'}</span></div>
+    {topics.length > 0 && <div class="topic-browser" hidden>
+      <p id="topic-label">Browse by topic</p>
+      <div class="topic-filters" role="group" aria-labelledby="topic-label">
+        <button type="button" data-topic="" aria-pressed="true" aria-controls="home-articles">All <span>{articles.length}</span></button>
+        {topics.map(([topic, { label, count }]) => <button type="button" data-topic={topic} aria-pressed="false" aria-controls="home-articles">{label} <span>{count}</span></button>)}
+      </div>
+    </div>}
+    <div id="home-articles">
+    {articles.length ? <ArticleList articles={articles} compact /> : <div class="empty-state"><span class="empty-icon" aria-hidden="true">↳</span><div><h3>The notebook is just opening.</h3><p>Articles and experiment notes will appear here as they are published. In the meantime, get to know the person behind the notes.</p><a class="text-link" href="/resume/">Meet Atul <span aria-hidden="true">↗</span></a></div></div>}
     </div>
-    <div class="notebook-art" aria-hidden="true"><div class="art-grid"></div><span class="art-label">OBSERVE / QUESTION / EXPERIMENT</span><svg viewBox="0 0 400 320"><g fill="none" stroke="currentColor" stroke-width="1.4"><ellipse cx="200" cy="156" rx="125" ry="49" transform="rotate(-35 200 156)"/><ellipse cx="200" cy="156" rx="125" ry="49" transform="rotate(35 200 156)"/><ellipse cx="200" cy="156" rx="125" ry="49" transform="rotate(90 200 156)"/><circle cx="200" cy="156" r="13" fill="currentColor"/><circle cx="292" cy="95" r="6" fill="#c17c47" stroke="none"/><circle cx="120" cy="215" r="5" fill="#c17c47" stroke="none"/></g></svg><span class="art-foot">An idea is a good place to start.</span></div>
-  </section>
-  <section id="explore" class="wrap section-block"><div class="section-heading"><div><p class="eyebrow">FOLLOW YOUR CURIOSITY</p><h2>A few paths to explore</h2></div><span class="section-note">Different subjects. The same curiosity.</span></div>
-    <div class="path-grid"><a class="path-card" href="/it/"><span class="path-number">01 / TECHNOLOGY</span><span class="path-symbol" aria-hidden="true">&lt;/&gt;</span><h3>Inside technology <span>↗</span></h3><p>Software, systems, and experiments. Understanding how things work by getting hands-on.</p><span class="card-link">Visit the IT blog</span></a><a class="path-card warm" href="/non-it/"><span class="path-number">02 / BEYOND TECHNOLOGY</span><span class="path-symbol" aria-hidden="true">✳</span><h3>Outside the usual <span>↗</span></h3><p>A place for knowledge, observations, and explorations that don't fit inside a technical box.</p><span class="card-link">Visit the non-IT blog</span></a></div>
-  </section>
-  <section class="wrap section-block"><div class="section-heading"><div><p class="eyebrow">FROM THE NOTEBOOK</p><h2>Latest writing</h2></div></div>
-    {articles.length ? <ArticleList articles={articles} /> : <div class="empty-state"><span class="empty-icon" aria-hidden="true">↳</span><div><h3>The notebook is just opening.</h3><p>Articles and experiment notes will appear here as they are published. In the meantime, get to know the person behind the notes.</p><a class="text-link" href="/resume/">Meet Atul <span aria-hidden="true">↗</span></a></div></div>}
   </section>
   <section class="wrap about-strip">
     <div>
@@ -43,10 +64,53 @@ const articles = (await publishedArticles()).slice(0, 4);
   </section>
 </Base>
 
+<script>
+  const browser = document.querySelector<HTMLElement>('.topic-browser');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-topic]')];
+  const rows = [...document.querySelectorAll<HTMLElement>('#home-articles .article-row')];
+  const count = document.querySelector<HTMLElement>('.post-count');
+  const normalize = (tag: string) => tag.trim().toLowerCase().replace(/[-\s]+/g, ' ');
+  const articleTopics = rows.map(row => new Set((JSON.parse(row.dataset.tags ?? '[]') as string[]).map(normalize)));
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const topic = button.dataset.topic ?? '';
+      let visible = 0;
+      rows.forEach((row, index) => {
+        row.hidden = topic !== '' && !articleTopics[index].has(topic);
+        if (!row.hidden) visible++;
+      });
+      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      if (count) count.textContent = `${visible} ${visible === 1 ? 'article' : 'articles'}${topic ? ` tagged ${topic}` : ''}`;
+    });
+  });
+  if (browser) browser.hidden = false;
+</script>
+
 <style>
+  .topic-browser { margin-bottom: 16px; }
+  .topic-browser > p { margin-bottom: 8px; font-size: 12px; font-weight: 600; }
+  .topic-filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 5px; margin: -5px; }
+  .topic-filters button { flex-shrink: 0; cursor: pointer; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--paper); color: var(--ink); font-size: 12px; text-transform: capitalize; }
+  .topic-filters button span { margin-left: 5px; opacity: .75; }
+  .topic-filters button:hover { border-color: var(--green); }
+  .topic-filters button[aria-pressed="true"] { background: var(--green); color: white; border-color: var(--green); }
+  .home-intro { padding-block: 32px 28px; }
+  .home-intro .eyebrow { margin-bottom: 10px; }
+  .home-intro h1 { font-size: clamp(30px, 4vw, 46px); margin-bottom: 10px; }
+  .home-intro h1 em { color: var(--green); font-style: normal; }
+  .home-intro > p:not(.eyebrow) { font-size: 15px; margin-bottom: 16px; }
+  .home-topics { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 13px; font-weight: 600; }
+  .home-topics a { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+  .home-writing { padding-block: 24px; }
+  .home-writing .section-heading { align-items: center; margin-bottom: 18px; }
+  .home-writing h2 { font-size: 28px; }
+  .post-count { font-size: 12px; color: var(--muted); text-align: right; }
+  .about-strip { padding: 24px; margin-bottom: 32px; }
+  .about-strip h2 { font-size: 28px; }
+
   .about-photo {
     display: block;
-    width: clamp(300px, 36vw, 400px);
+    width: clamp(200px, 25vw, 280px);
     max-width: 100%;
     height: auto;
     border-radius: 14px;
@@ -60,6 +124,7 @@ const articles = (await publishedArticles()).slice(0, 4);
   }
 
   @media (max-width: 640px) {
+    .topic-filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 10px; }
     .about-photo { width: min(100%, 400px); margin-top: 1.5rem; }
   }
 </style>
