@@ -1,7 +1,8 @@
 ---
 title: "I wanted to give Pizza Hut feedback. I ended up debugging a dropdown."
-description: "A city lookup on HTTPS port 444 stalled Pizza Hut’s feedback form. What a 204 preflight tells us and how to keep feedback flowing when a lookup fails."
+description: "Pizza Hut’s city lookup returned a 504 on port 444. Why Firefox showed a CORS error, what the gateway told us and how to keep the form usable."
 publishedAt: "2026-12-21"
+updatedAt: "2026-12-21"
 type: article
 tags: [system-design, reliability, testing, cors, https]
 draft: false
@@ -50,7 +51,20 @@ Think of the two requests as two questions.
 
 A 204 is a perfectly ordinary reply to the first question. The browser still checks the permission headers. And a proxy can answer OPTIONS even when the application behind it is struggling to answer GET.
 
-That made a blanket block on port 444 less convincing. If I were investigating this with the team, I would look for the GET in the access logs, check the upstream response time and compare the response headers with what the browser received. A [failed fetch](https://developer.mozilla.org/en-US/docs/Web/API/Window/fetch) alone cannot tell us where the request failed.
+## The GET came back. Where were the cities?
+
+In a later capture, I let the request finish. Firefox showed two things about the very same GET.
+
+- The Headers panel showed **HTTP/2 504 Gateway Time-out** with `Server: awselb/2.0`. The response body was a short HTML error page.
+- The Network panel flagged **CORS Missing Allow Origin**.
+
+So the browser could reach port 444. A gateway answered there. The 504 tells us that the gateway timed out waiting for an upstream operation. The server header points to AWS Elastic Load Balancing. [AWS lists several possible causes](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-troubleshooting.html#http-504-issues), including a connection timeout and a target taking too long to respond. I would need the load balancer and application logs to tell those apart.
+
+Why did Firefox show a CORS error as well? The 504 response lacked [Access-Control-Allow-Origin](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS/Errors/CORSMissingAllowOrigin). Developer tools could show me the response, but the browser would not let the page’s JavaScript read it. That also explains how a timeout can appear to the application as a generic [fetch failure](https://developer.mozilla.org/en-US/docs/Web/API/Window/fetch).
+
+There was a tempting green 200 in the row below. That was a separate public IP lookup. It told me nothing about the health of the city service.
+
+Fixing the CORS headers on the error response would let the application recognise the 504 and offer a more useful message. I would still be waiting for my list of cities.
 
 ## Would moving it to 443 fix the form?
 
@@ -76,7 +90,9 @@ That last step is easy to miss. A text box is useless if the backend still rejec
 
 ## The test I would add to the release suite
 
-In a test environment, let OPTIONS return 204 with the correct CORS headers. Hold the city GET open. Leave the submission service healthy.
+I would test two failures. First, return a 504 without the CORS header, just as Firefox recorded. Then repeat with the correct header so the application can read the status. In both cases, the customer should be able to continue.
+
+For a third test, let OPTIONS return 204 with the correct CORS headers. Hold the city GET open. Leave the submission service healthy.
 
 Now try to submit feedback.
 
