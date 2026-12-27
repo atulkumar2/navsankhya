@@ -2,7 +2,7 @@
 title: "Reverse-Engineering the Suzuki Jimny’s Global Export Numbers (With a Little Help from AI)"
 description: "An AI-assisted experiment estimates Japan near half of FY26 Jimny exports, then models the other markets with explicit assumptions and uncertainty."
 publishedAt: "2026-12-12"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-27"
 type: experiment
 tags: [ai-research, data-analysis, automotive, supply-chain, curiosity, experiments]
 draft: false
@@ -152,6 +152,23 @@ I also checked whether Japan's three-door exports could isolate the Australian m
 
 Finally, these are calendar-year sales, while the Indian denominator covers April 2025–March 2026 dispatches. The broader Australia sensitivity span of **about 3,000–6,500** below combines a 50–80% XL-share assumption with an additional ±15% period-and-stock factor. It is a conditional FY26 allocation scenario, not a directly measured import count.
 
+### A second Australian clue: regulatory entries versus sales
+
+Following the initial research, I found another useful series: Australia's government records of vehicles entered on the **Register of Approved Vehicles (RAV)**. This gives me a supply-side indicator alongside sales, even though it cannot separate the Indian five-door from the Japanese three-door.
+
+| Australian Jimny measure | Jan–Nov 2025 | Jan–Nov 2026 | Change |
+| --- | ---: | ---: | ---: |
+| Type-approval RAV entries | 6,627 | 6,973 | **+5.2%** |
+| New-vehicle sales, combined nameplate | 6,731 | 6,530 | **−3.0%** |
+
+The regulatory figures come from BITRE's model tables: [November 2025, PDF page 26](https://www.bitre.gov.au/sites/default/files/documents/BITRE-RVSA-Statistics-Nov-2025.pdf#page=26) and [November 2026, PDF page 29](https://www.bitre.gov.au/sites/default/files/documents/Road%20vehicle%20entry%20and%20recall%20statistics-Nov.pdf#page=29). Sales are from the [CarExpert Atlas, using VFACTS data supplied by FCAI](https://atlas.carexpert.com.au/make/suzuki/jimny). The changes use the same January–November window in both years.
+
+For full calendar 2025, BITRE records **7,116 entries**, alongside the **7,027 sales** used above. In November alone, entries increased from **126 to 386** year on year—just over threefold. [BITRE December 2025, PDF page 26](https://www.bitre.gov.au/sites/default/files/documents/bitre-rvsa-statistics-dec-2025.pdf#page=26).
+
+More Jimnys were entered on the regulatory register through November 2026 despite slightly lower reported sales. **These are regulatory entries, not customs imports, export dispatches or an India/Japan split.** BITRE says RAV entry does not establish whether or when a vehicle will be sold; the model tables cover type approvals and exclude concessional approvals and second-stage manufacture. The difference between entries and sales therefore cannot be treated as a measured inventory change.
+
+This is a later calendar-period cross-check, not a replacement for the April 2025–March 2026 export calculation. It adds evidence about Australian market supply while leaving the working 50:50 body-style assumption—and its uncertainty—intact. The November 2026 BITRE release was added after the initial research; the [release index](https://www.bitre.gov.au/resource/roads-vehicles/road-vehicle-entry-and-recall-statistics) lists it as 23 December 2026.
+
 ## Approximate allocations for the other markets
 
 Local nameplate totals provide scale, even when they combine three- and five-door vehicles. For calendar 2025:
@@ -248,6 +265,16 @@ CarExpert's June 2024 interview directly reports a named Suzuki Australia repres
 - [INEGI-derived compilation](https://cuantocostaba.com/suzuki/jimny/2025/)
 - [VFACTS-based full-year reporting](https://drivingenthusiast.com.au/2026/01/vfacts-december-2025-new-car-sales-results-for-australia/)
 - [Cars.co.za annual model-sales reporting](https://www.cars.co.za/motoring-news/south-africas-best-selling-ladder-frame-suvs-in-2025/332861/)
+
+### Additional Australia regulatory and sales sources
+
+This follow-up was checked on 27 December 2026, after the initial research date above. The 2025 January–November sales comparison uses 7,027 full-year sales less 296 December sales, giving 6,731; the monthly series is also available in the linked Team Ghetto Racing sales history.
+
+- [BITRE release index and reporting scope](https://www.bitre.gov.au/resource/roads-vehicles/road-vehicle-entry-and-recall-statistics)
+- [BITRE November 2025 model entries, PDF page 26](https://www.bitre.gov.au/sites/default/files/documents/BITRE-RVSA-Statistics-Nov-2025.pdf#page=26)
+- [BITRE December 2025 model entries, PDF page 26](https://www.bitre.gov.au/sites/default/files/documents/bitre-rvsa-statistics-dec-2025.pdf#page=26)
+- [BITRE November 2026 model entries, PDF page 29](https://www.bitre.gov.au/sites/default/files/documents/Road%20vehicle%20entry%20and%20recall%20statistics-Nov.pdf#page=29)
+- [CarExpert Atlas: Suzuki Jimny sales, latest dataset November 2026](https://atlas.carexpert.com.au/make/suzuki/jimny)
 
 ### Photograph and licence
 
