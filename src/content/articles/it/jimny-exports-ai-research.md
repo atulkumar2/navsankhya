@@ -183,26 +183,42 @@ Local nameplate totals provide scale, even when they combine three- and five-doo
 
 These are **calendar-year sales inputs**, not FY26 export measurements. I found no evidence establishing the earlier draft's “65–75% five-door share” as an industry statistic. Australia also sold existing three-door stock during its model transition, so a supply pause does not establish a clean body-style split. [Australia supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume).
 
+### Chile: align the registrations, then estimate the body-style mix
+
+ANAC's Registro Civil-based model tables give **3,011 Jimny registrations in calendar 2025**, **716 in January–March 2025**, and **692 in January–March 2026**. The April 2025–March 2026 total is therefore **3,011 − 716 + 692 = 2,987**, combining both body styles. The nameplate input now matches FY26. [ANAC December 2025](https://www.anac.cl/wp-content/uploads/2026/01/12-ANAC-Mercado-Automotor-Diciembre-2025.pdf#page=15), [ANAC March 2025](https://www.anac.cl/wp-content/uploads/2025/04/03-ANAC-Mercado-Automotor-Marzo-2025.pdf#page=15), [ANAC March 2026](https://www.anac.cl/wp-content/uploads/2026/04/03-ANAC-Mercado-Automotor-Marzo-2026.pdf#page=15).
+
+A July 2026 Autocosmos report says cumulative five-door sales over its commercial life were nearly three times those of the three-door. I use this as a reason for a **working 75% five-door share**, replacing the generic 65% assumption. The report is secondary evidence covering a longer period, including months after FY26; it is not a measured FY26 split. [Autocosmos, 10 July 2026](https://noticias.autocosmos.cl/2026/07/10/suzuki-ajusta-su-oferta-de-modelos-en-chile-en-virtud-de-la-normativa-de-emisiones).
+
+The calculation becomes **2,987 × 75% = 2,240.25**, or **about 2,200 India-built five-doors, equivalent to 3.1% of reported Indian FY26 exports**. An illustrative **65–80%** mix gives roughly **1,900–2,400**. This span varies the mix only: it excludes unmeasured shipment-to-registration timing and stock changes. The same reporting also describes an emissions-related pre-registration deadline in January 2026, a further reason registrations may not track customer deliveries or Indian dispatches month by month.
+
+### South Africa: better evidence for the share, with the period gap still open
+
+In a **30 January 2025** review, Double Apex reports **3,613 five-doors versus 901 three-doors since the five-door's introduction**, explicitly attributing the figures to Suzuki Auto South Africa. That is **3,613 ÷ 4,514 ≈ 80%**. This company-supplied historical split is a stronger basis than my previous generic 65%, but it predates FY26 and does not establish its actual mix. [Double Apex: Suzuki Jimny GLX Five-Door Manual Driven](https://doubleapex.co.za/suzuki-jimny-glx-five-door-manual-driven/).
+
+I apply **80% to the existing 3,526 calendar-2025 nameplate sales**, giving **2,820.8**, or **about 2,800 five-doors and 3.9% of the reported Indian export total**. This is still a calendar-sales-based allocation scenario: I have not verified the complete April 2025–March 2026 Jimny total. It must not be described as an observed FY26 South African import count.
+
+For sensitivity, I choose a **70–90%** five-door share and retain the illustrative **0.85–1.15** period-and-stock multiplier. This produces roughly **2,100–3,600 vehicles**. Neither range is measured inventory data or a confidence interval; the historical mix and the target-year period can both differ.
+
 ### A transparent allocation scenario
 
 **Only Japan has a model-attribution argument tied to monthly import registrations. The four allocations below are illustrative scenarios, not independently established country export estimates.** They answer “what would the split look like under these assumptions?”
 
-The central scenario uses **4,964 FY26 regulatory entries × 50% for Australia**, and an illustrative **65% of calendar-2025 sales for Mexico, South Africa and Chile**. For those three sales-based markets, sensitivity varies the five-door share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. Australia's separate sensitivity varies its assumed XL share from **40% to 60%**, without an additional timing multiplier. These are modelling assumptions, not verified target-year body-style shares or measured timing adjustments.
+The central scenario uses **50% of 4,964 FY26 regulatory entries for Australia**, **75% of 2,987 FY26 registrations for Chile**, **80% of 3,526 calendar-2025 sales for South Africa**, and an illustrative **65% of 7,994 calendar-2025 sales for Mexico**. Australia and Chile now match the FY26 reporting period; Mexico and South Africa retain calendar-year inputs. The latter two allocations therefore still assume unchanged scale between the periods.
 
-**Formula:** Australia = 4,964 FY26 all-Jimny type-approval entries × assumed five-door share. Mexico, South Africa and Chile = calendar-2025 all-Jimny sales × assumed five-door share × period-and-stock multiplier. Japan uses the separate JAIA method. Other destinations are the residual against 72,209.
+**Formula:** country central scenario = the stated all-Jimny input × the assumed five-door share. Japan uses the separate JAIA method. The period-and-stock multiplier is 1.0 at the centre. Sensitivity uses Mexico's 50–80% share and 0.85–1.15 multiplier; South Africa's 70–90% share and 0.85–1.15 multiplier; Australia's 40–60% share only; and Chile's 65–80% share only. These assumptions are not verified target-year body-style shares or measured timing adjustments. Other destinations are the residual against 72,209.
 
 | Destination | Central scenario, vehicles (rounded) | Share of reported total | Sensitivity span, vehicles (rounded) | Basis |
 | --- | ---: | ---: | ---: | --- |
 | Japan | **39,400** | **54.6%** | **36,400–42,400** | Registration proxy and assumed timing adjustment |
 | Mexico | ~5,200 | 7.2% | ~3,400–7,400 | Sales × assumed body-style and timing factors |
 | Australia | **~2,500** | **3.4%** | ~2,000–3,000 | FY26 regulatory entries × 50%; sensitivity varies mix only |
-| South Africa | ~2,300 | 3.2% | ~1,500–3,200 | Sales × assumed body-style and timing factors |
-| Chile | ~2,000 | 2.7% | ~1,300–2,800 | Sales × assumed body-style and timing factors |
-| All other destinations | **~20,800** | **28.9%** | ~13,400–27,600 | Residual, not independently measured |
+| South Africa | **~2,800** | **3.9%** | ~2,100–3,600 | Calendar-2025 sales × historical 80% mix; period and stock assumptions |
+| Chile | **~2,200** | **3.1%** | ~1,900–2,400 | FY26 registrations × assumed 75% mix; sensitivity varies mix only |
+| All other destinations | **~20,000** | **27.7%** | ~13,400–26,400 | Residual, not independently measured |
 
-The revised central residual is **72,209 − 39,432 − 5,196.10 − 2,482 − 2,291.90 − 1,957.15 = 20,849.85**, or **about 20,800 vehicles and 28.9%**. Reducing Australia's allocation increases this residual; Japan's estimate and the Japan-versus-rest chart are unchanged.
+The revised central residual is **72,209 − 39,432 − 5,196.10 − 2,482 − 2,820.80 − 2,240.25 = 20,037.85**, or **about 20,000 vehicles and 27.7%**. The higher Chile and South Africa allocations reduce the residual. Japan's estimate and the Japan-versus-rest chart are unchanged.
 
-*Australia's sensitivity covers assumed body-style mix only; its unmeasured dispatch-to-entry timing uncertainty also carries into the residual. Percentages use unrounded calculations; rounded vehicle figures need not add exactly to 72,209. Sensitivity endpoints are calculated before rounding. These are conditional spans, not confidence intervals, and do not prove a rank order. The residual's minimum uses all five named markets at their maximum assumptions, and vice versa; the ranges cannot be added independently.*
+*Australia's and Chile's sensitivity spans cover assumed body-style mix only; their unmeasured dispatch-to-entry or registration timing uncertainty also carries into the residual. Percentages use unrounded calculations; rounded vehicle figures need not add exactly to 72,209. Sensitivity endpoints are calculated before rounding. These are conditional spans, not confidence intervals, and do not prove a rank order. The residual's minimum uses all five named markets at their maximum assumptions, and vice versa; the ranges cannot be added independently.*
 
 This gives a reproducible numerical picture while exposing its weakest inputs. Japan's conclusion is better supported than the four assumed body-style allocations. Changing those assumptions can materially move the residual without changing the evidence for Japan. I have therefore charted only Japan versus the rest, rather than giving the speculative four-country split the appearance of a measured pie chart.
 
@@ -214,7 +230,7 @@ The manufacturing story also remains compelling: a five-door model made in Gurug
 
 For me, this is the value of iterative prompting. The questions moved the investigation from corporate disclosures to local records, then to manufacturing boundaries and vehicle classifications. Checking the monthly figures improved the approximation; spelling out the assumptions made it usable without pretending to have Maruti's internal destination ledger.
 
-*Revision note: Australia's central estimate now uses 4,964 FY26 regulatory entries × an assumed 50% five-door share, giving 2,482 (~2,500; 3.4%). The residual and sensitivity endpoints have been recalculated. The body-style split and dispatch-to-entry timing remain uncertain; regulatory entries are not customs imports or verified Indian dispatches.*
+*Revision note: Australia uses FY26 regulatory entries × an assumed 50% share (~2,500; 3.4%). Chile now uses FY26 registrations × an assumed 75% share (~2,200; 3.1%). South Africa uses calendar-2025 sales × a historically supported 80% share (~2,800; 3.9%); its FY26 period total remains unverified. The residual and sensitivity endpoints have been recalculated. All allocations retain the stated proxy, body-style and dispatch-timing uncertainties.*
 
 ## Sources and methodology
 
@@ -280,6 +296,16 @@ This follow-up was checked on 27 December 2026, after the initial research date 
 - [BITRE December 2025 model entries, PDF page 26](https://www.bitre.gov.au/sites/default/files/documents/bitre-rvsa-statistics-dec-2025.pdf#page=26)
 - [BITRE November 2026 model entries, PDF page 29](https://www.bitre.gov.au/sites/default/files/documents/Road%20vehicle%20entry%20and%20recall%20statistics-Nov.pdf#page=29)
 - [CarExpert Atlas: Suzuki Jimny sales, latest dataset November 2026](https://atlas.carexpert.com.au/make/suzuki/jimny)
+
+### Chile and South Africa refinement sources
+
+These follow-up calculations were checked on 27 December 2026. ANAC supplies the registration inputs; Autocosmos provides the longer-period Chilean mix clue. Double Apex directly attributes its historical South African split to Suzuki Auto SA. Applying either mix to the target period remains this article's assumption.
+
+- [ANAC December 2025, model ranking, PDF page 15](https://www.anac.cl/wp-content/uploads/2026/01/12-ANAC-Mercado-Automotor-Diciembre-2025.pdf#page=15)
+- [ANAC March 2025, model ranking, PDF page 15](https://www.anac.cl/wp-content/uploads/2025/04/03-ANAC-Mercado-Automotor-Marzo-2025.pdf#page=15)
+- [ANAC March 2026, model ranking, PDF page 15](https://www.anac.cl/wp-content/uploads/2026/04/03-ANAC-Mercado-Automotor-Marzo-2026.pdf#page=15)
+- [Autocosmos: Suzuki's Chilean model changes and cumulative Jimny body-style comparison, 10 July 2026](https://noticias.autocosmos.cl/2026/07/10/suzuki-ajusta-su-oferta-de-modelos-en-chile-en-virtud-de-la-normativa-de-emisiones)
+- [Double Apex: company-supplied historical South African body-style sales, 30 January 2025](https://doubleapex.co.za/suzuki-jimny-glx-five-door-manual-driven/)
 
 ### Photograph and licence
 
