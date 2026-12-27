@@ -163,3 +163,13 @@ test('Saraswati editions link to each other and identify the current language', 
     }
   }
 });
+
+test('homepage counts both Saraswati editions as one card', () => {
+  const home = read('index.html');
+  const cards = home.match(/<article class="article-row"[^>]*>[\s\S]*?<\/article>/g) ?? [];
+  const bilingual = cards.filter(card => card.includes('saraswati-bhi-ek-din') || card.includes('even-the-saraswati'));
+  assert.equal(bilingual.length, 1);
+  assert.ok(bilingual[0].includes('href="/non-it/even-the-saraswati-runs-dry/" hreflang="en"'));
+  assert.ok(bilingual[0].includes('href="/non-it/saraswati-bhi-ek-din-sookh-jaati-hai/" hreflang="hi"'));
+  assert.ok(home.includes(`>${cards.length} articles</span>`));
+});

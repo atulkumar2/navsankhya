@@ -2,19 +2,29 @@
 import type { CollectionEntry } from 'astro:content';
 import { articlePath } from '../lib/publication.mjs';
 import { formatDate } from '../lib/content';
-interface Props { articles: CollectionEntry<'articles'>[]; compact?: boolean; }
+type Article = CollectionEntry<'articles'>;
+interface Props { articles: (Article & { editions?: Article[] })[]; compact?: boolean; }
 const { articles, compact = false } = Astro.props;
 ---
 <div class:list={["article-list", { compact }]}>
   {articles.map(article => <article class="article-row" data-category={article.data.type === 'experiment' ? 'experiment' : article.id.startsWith('it/') ? 'it' : 'non-it'} data-tags={compact ? JSON.stringify(article.data.tags) : undefined}>
     <div class="article-meta"><span>{article.id.startsWith('it/') ? 'IT' : 'Non-IT'} {article.data.type === 'experiment' && '· Experiment'}</span><time datetime={article.data.publishedAt}>{formatDate(article.data.publishedAt)}</time></div>
-    <h3><a href={articlePath(article.id)}>{article.data.title}<span aria-hidden="true"> ↗</span></a></h3>
-    <p>{article.data.description}</p>
+    {(article.editions ?? [article]).map(edition => (
+      <div class="edition" lang={edition.data.lang}>
+        <h3><a href={articlePath(edition.id)} hreflang={edition.data.lang}>
+          {edition.data.title}<span aria-hidden="true">↗</span>
+        </a></h3>
+        <p>{edition.data.description}</p>
+      </div>
+    ))}
     {!compact && <div class="tags">{article.data.tags.map(tag => <span>{tag}</span>)}</div>}
   </article>)}
 </div>
 
 <style>
+  .edition + .edition { margin-top: 12px; padding-top: 12px; border-top: 1px solid #20234024; }
+  .compact .edition:lang(hi) h3 { line-height: 1.5; }
+  .compact .edition:lang(hi) p { font-size: 14px; }
   .compact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; }
   .compact .article-row { min-width: 0; margin: 0; padding: 14px 16px; border: 1px solid #ddd5f1; border-left: 3px solid #9277ce; border-radius: 8px; background: #f4f0fc; box-shadow: none; }
   .compact .article-row[data-category="non-it"] { background: #fff3eb; border-color: #efd9c9; border-left-color: #c58358; }

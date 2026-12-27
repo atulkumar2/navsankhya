@@ -2,7 +2,21 @@
 import Base from '../layouts/Base.astro';
 import ArticleList from '../components/ArticleList.astro';
 import { publishedArticles } from '../lib/content';
-const articles = await publishedArticles();
+const published = await publishedArticles();
+type Article = (typeof published)[number];
+const groups = new Map<string, Article[]>();
+for (const article of published) {
+  const key = article.data.translationGroup ? 'group:' + article.data.translationGroup : article.id;
+  const editions = groups.get(key) ?? [];
+  editions.push(article);
+  groups.set(key, editions);
+}
+// Keep the newest edition's position and count each topic once per story.
+const articles = Array.from(groups.values(), editions => ({
+  ...editions[0],
+  editions,
+  data: { ...editions[0].data, tags: [...new Set(editions.flatMap(entry => entry.data.tags))] },
+}));
 const topicCounts = new Map<string, { label: string; count: number }>();
 for (const article of articles) {
   const topics = new Set(article.data.tags.map(tag => tag.trim().toLowerCase().replace(/[-\s]+/g, ' ')).filter(Boolean));
