@@ -135,22 +135,23 @@ The **5 December 2024 Team-BHP post #26** also relays a report attributing appro
 
 Separately, Team Ghetto Racing estimates a similar mix from VIN and registration data. This is enthusiast analysis and offers corroboration. **Neither the 2024 company commentary nor that independent analysis establishes an audited calendar-2025 or FY26 split**: demand, orders, registrations and export dispatches can differ. [Australian Jimny history: sales figures](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/history/gen4/), [VIN-data methodology](https://teamghettoracing.com/vehicles/cars/2019-jimny-jb74w/buying/vins/).
 
-I therefore use **50% as Australia's working five-door share**, replacing the earlier unsupported 65% central assumption. Applying that approximate mix to calendar-2025 sales gives **7,027 × 50% ≈ 3,500 India-built five-door XLs**. The other shares remain sensitivity examples:
+I therefore use **50% as Australia's working five-door share**, informed by the company commentary and independent analysis. The stronger input is now BITRE's **4,964 type-approval Jimny entries for April 2025–March 2026**, matching India's FY26 period. This is the **“Last 12 months”** figure in the March 2026 report, not its 1,914 calendar-year-to-date figure. [BITRE March 2026, Table 12, PDF page 25](https://www.bitre.gov.au/sites/default/files/documents/BITRE-RVSA-Statistics-Mar-2026.pdf#page=25).
 
-| Assumed five-door XL share | Approximate XL volume from 7,027 calendar-year sales |
+Applying the approximate mix gives **4,964 × 50% = 2,482**, rounded to **about 2,500 India-built five-door Jimnys**, equivalent to **3.4% of reported Indian FY26 Jimny exports**. This replaces the earlier ~3,500 baseline based on calendar-2025 sales. The period now matches, while the measurement remains regulatory entries rather than Indian dispatches.
+
+| Assumed five-door XL share | Approximate XL component of 4,964 FY26 regulatory entries |
 | --- | ---: |
-| **50% — working assumption informed by company commentary and independent analysis** | **~3,500** |
-| 65% — higher-XL scenario | ~4,600 |
-| 75% | ~5,300 |
-| 80% | ~5,600 |
+| 40% — lower-share sensitivity | ~2,000 |
+| **50% — working assumption informed by company commentary and independent analysis** | **~2,500** |
+| 60% — higher-share sensitivity | ~3,000 |
 
-A figure around **4,500–5,500** requires a higher assumed XL share. The sourced 50:50 analysis instead supports a lower working baseline near **3,500**, while remaining an approximate mix that needs period and stock adjustments.
+The **40–60% mix range is an illustrative assumption, not a measured FY26 split or confidence interval**. Its ~2,000–3,000 span excludes any additional dispatch-to-entry timing adjustment. Vehicles can leave India in one fiscal year and enter the Australian register in another, so actual Indian FY26 shipments could fall outside this span. The 2024 demand commentary also need not describe FY26 regulatory entries exactly.
 
 Two supply interruptions also complicate the mix: the three-door model's 2025 safety-rule transition left existing stock available for sale, while the XL had a separate stop-sale in July–August 2025. Neither event establishes the annual body-style split on its own. [Model-supply context](https://www.carexpert.com.au/car-news/suzuki-jimny-stop-sale-lifted-australian-deliveries-resume).
 
 I also checked whether Japan's three-door exports could isolate the Australian mix. Suzuki's public export release gives an all-model total, while the JAMA export selector separates vehicle categories rather than identifying Jimny. Neither checked source supplied the Jimny-specific Japan-to-Australia dispatch series needed for that subtraction. [Suzuki export release](https://www.globalsuzuki.com/globalnews/2026/0129.html), [JAMA export categories](https://jamaserv.jama.or.jp/newdb/exp4/exp4TpMkEntry.html).
 
-Finally, these are calendar-year sales, while the Indian denominator covers April 2025–March 2026 dispatches. The broader Australia sensitivity span of **about 3,000–6,500** below combines a 50–80% XL-share assumption with an additional ±15% period-and-stock factor. It is a conditional FY26 allocation scenario, not a directly measured import count.
+Using FY26 regulatory entries removes the previous calendar-year mismatch for Australia. It does not remove uncertainty about body-style mix, manufacturing attribution or dispatch-to-entry timing. The estimate is a conditional India-built allocation proxy, not a verified customs import or country dispatch count.
 
 ### A second Australian clue: regulatory entries versus sales
 
@@ -167,7 +168,7 @@ For full calendar 2025, BITRE records **7,116 entries**, alongside the **7,027 s
 
 More Jimnys were entered on the regulatory register through November 2026 despite slightly lower reported sales. **These are regulatory entries, not customs imports, export dispatches or an India/Japan split.** BITRE says RAV entry does not establish whether or when a vehicle will be sold; the model tables cover type approvals and exclude concessional approvals and second-stage manufacture. The difference between entries and sales therefore cannot be treated as a measured inventory change.
 
-This is a later calendar-period cross-check, not a replacement for the April 2025–March 2026 export calculation. It adds evidence about Australian market supply while leaving the working 50:50 body-style assumption—and its uncertainty—intact. The November 2026 BITRE release was added after the initial research; the [release index](https://www.bitre.gov.au/resource/roads-vehicles/road-vehicle-entry-and-recall-statistics) lists it as 23 December 2026.
+This later calendar-period comparison provides context; the refined FY26 allocation above uses the separate April 2025–March 2026 regulatory-entry total. Neither series independently verifies the working 50:50 body-style assumption. The November 2026 BITRE release was added after the initial research; the [release index](https://www.bitre.gov.au/resource/roads-vehicles/road-vehicle-entry-and-recall-statistics) lists it as 23 December 2026.
 
 ## Approximate allocations for the other markets
 
@@ -186,20 +187,22 @@ These are **calendar-year sales inputs**, not FY26 export measurements. I found 
 
 **Only Japan has a model-attribution argument tied to monthly import registrations. The four allocations below are illustrative scenarios, not independently established country export estimates.** They answer “what would the split look like under these assumptions?”
 
-The central scenario uses **50% five-doors for Australia**, informed by the reported 2024 Suzuki commentary and the independent VIN-based analysis, and an illustrative **65% for Mexico, South Africa and Chile**. It treats calendar-2025 sales as an unchanged-scale proxy for FY26 dispatches. The sensitivity calculation varies that share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. These remain modelling assumptions, not verified body-style shares for the target year or measured stock adjustments.
+The central scenario uses **4,964 FY26 regulatory entries × 50% for Australia**, and an illustrative **65% of calendar-2025 sales for Mexico, South Africa and Chile**. For those three sales-based markets, sensitivity varies the five-door share from **50% to 80%**, with a further **0.85–1.15 multiplier** for period and stock differences. Australia's separate sensitivity varies its assumed XL share from **40% to 60%**, without an additional timing multiplier. These are modelling assumptions, not verified target-year body-style shares or measured timing adjustments.
 
-**Formula:** country scenario = calendar-2025 all-Jimny sales × assumed five-door share × period-and-stock multiplier. Japan uses the separate JAIA method. Other destinations are the residual against 72,209.
+**Formula:** Australia = 4,964 FY26 all-Jimny type-approval entries × assumed five-door share. Mexico, South Africa and Chile = calendar-2025 all-Jimny sales × assumed five-door share × period-and-stock multiplier. Japan uses the separate JAIA method. Other destinations are the residual against 72,209.
 
 | Destination | Central scenario, vehicles (rounded) | Share of reported total | Sensitivity span, vehicles (rounded) | Basis |
 | --- | ---: | ---: | ---: | --- |
 | Japan | **39,400** | **54.6%** | **36,400–42,400** | Registration proxy and assumed timing adjustment |
 | Mexico | ~5,200 | 7.2% | ~3,400–7,400 | Sales × assumed body-style and timing factors |
-| Australia | ~3,500 | 4.9% | ~3,000–6,500 | Sales × 50% working mix; period and stock assumptions |
+| Australia | **~2,500** | **3.4%** | ~2,000–3,000 | FY26 regulatory entries × 50%; sensitivity varies mix only |
 | South Africa | ~2,300 | 3.2% | ~1,500–3,200 | Sales × assumed body-style and timing factors |
 | Chile | ~2,000 | 2.7% | ~1,300–2,800 | Sales × assumed body-style and timing factors |
-| All other destinations | ~19,800 | 27.4% | ~9,900–26,600 | Residual, not independently measured |
+| All other destinations | **~20,800** | **28.9%** | ~13,400–27,600 | Residual, not independently measured |
 
-*Percentages use unrounded calculations; rounded vehicle figures need not add exactly to 72,209. Sensitivity endpoints are calculated before rounding. These are conditional spans, not confidence intervals, and do not prove a rank order. The residual's minimum uses all five named markets at their maximum assumptions, and vice versa; the ranges cannot be added independently.*
+The revised central residual is **72,209 − 39,432 − 5,196.10 − 2,482 − 2,291.90 − 1,957.15 = 20,849.85**, or **about 20,800 vehicles and 28.9%**. Reducing Australia's allocation increases this residual; Japan's estimate and the Japan-versus-rest chart are unchanged.
+
+*Australia's sensitivity covers assumed body-style mix only; its unmeasured dispatch-to-entry timing uncertainty also carries into the residual. Percentages use unrounded calculations; rounded vehicle figures need not add exactly to 72,209. Sensitivity endpoints are calculated before rounding. These are conditional spans, not confidence intervals, and do not prove a rank order. The residual's minimum uses all five named markets at their maximum assumptions, and vice versa; the ranges cannot be added independently.*
 
 This gives a reproducible numerical picture while exposing its weakest inputs. Japan's conclusion is better supported than the four assumed body-style allocations. Changing those assumptions can materially move the residual without changing the evidence for Japan. I have therefore charted only Japan versus the rest, rather than giving the speculative four-country split the appearance of a measured pie chart.
 
@@ -211,7 +214,7 @@ The manufacturing story also remains compelling: a five-door model made in Gurug
 
 For me, this is the value of iterative prompting. The questions moved the investigation from corporate disclosures to local records, then to manufacturing boundaries and vehicle classifications. Checking the monthly figures improved the approximation; spelling out the assumptions made it usable without pretending to have Maruti's internal destination ledger.
 
-*Revision note: the Japan calculation uses the monthly JAIA reconstruction. Australia's central working mix now uses the independently estimated 50:50 split, replacing the earlier 65% assumption; its allocation and the residual have been recalculated. All country figures remain subject to the stated proxy, period and inventory limitations.*
+*Revision note: Australia's central estimate now uses 4,964 FY26 regulatory entries × an assumed 50% five-door share, giving 2,482 (~2,500; 3.4%). The residual and sensitivity endpoints have been recalculated. The body-style split and dispatch-to-entry timing remain uncertain; regulatory entries are not customs imports or verified Indian dispatches.*
 
 ## Sources and methodology
 
@@ -267,6 +270,8 @@ CarExpert's June 2024 interview directly reports a named Suzuki Australia repres
 - [Cars.co.za annual model-sales reporting](https://www.cars.co.za/motoring-news/south-africas-best-selling-ladder-frame-suvs-in-2025/332861/)
 
 ### Additional Australia regulatory and sales sources
+
+- [BITRE March 2026, Table 12, PDF page 25: 4,964 Jimny entries over the last 12 months](https://www.bitre.gov.au/sites/default/files/documents/BITRE-RVSA-Statistics-Mar-2026.pdf#page=25)
 
 This follow-up was checked on 27 December 2026, after the initial research date above. The 2025 January–November sales comparison uses 7,027 full-year sales less 296 December sales, giving 6,731; the monthly series is also available in the linked Team Ghetto Racing sales history.
 
