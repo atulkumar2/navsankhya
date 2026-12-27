@@ -148,3 +148,18 @@ test('internal page links and local images resolve to built files', () => {
     }
   }
 });
+
+test('Saraswati editions link to each other and identify the current language', () => {
+  const editions = { hi: '/non-it/saraswati-bhi-ek-din-sookh-jaati-hai/', en: '/non-it/even-the-saraswati-runs-dry/' };
+  for (const [lang, path] of Object.entries(editions)) {
+    const html = read(path.slice(1) + 'index.html');
+    assert.ok(html.includes(`<html lang="${lang}"`));
+    const nav = html.match(/<nav class="languages"[^>]*>[\s\S]*?<\/nav>/)?.[0] ?? '';
+    assert.equal(nav.match(/aria-current="page"/g)?.length, 1);
+    assert.ok(nav.includes(`href="${path}" aria-current="page"`));
+    for (const [locale, url] of Object.entries(editions)) {
+      assert.ok(nav.includes(`hreflang="${locale}" href="${url}"`));
+      assert.ok(html.includes(`hreflang="${locale}" href="${new URL(url, site)}"`));
+    }
+  }
+});

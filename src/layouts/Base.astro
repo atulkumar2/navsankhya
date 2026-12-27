@@ -8,7 +8,8 @@ interface Props {
   description: string;
   image?: string;
   imageAlt?: string;
-  article?: { publishedAt: string; updatedAt?: string };
+  alternates?: { lang: string; href: string }[];
+  article?: { lang: string; publishedAt: string; updatedAt?: string };
 }
 const { title, description, image = '/images/social-default.png', imageAlt = 'Navsankhya - Notes, knowledge & experiments by Atul Kumar', article } = Astro.props;
 const links = [['/', 'Home'], ['/it/', 'IT Blog'], ['/non-it/', 'Non-IT Blog'], ['/github/', 'GitHub'], ['/resume/', 'Resume'], ['/links/', 'Links'], ['/contact/', 'Contact']];
@@ -21,6 +22,7 @@ const structuredData = article ? {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: title,
+  inLanguage: article.lang,
   description,
   url: canonical.href,
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical.href },
@@ -39,13 +41,16 @@ const structuredData = article ? {
 } : undefined;
 ---
 <!doctype html>
-<html lang="en">
+<html lang={article?.lang ?? 'en'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {Astro.props.alternates?.map(({ lang, href }) => (
+      <link rel="alternate" hreflang={lang} href={new URL(href, Astro.site)} />
+    ))}
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />

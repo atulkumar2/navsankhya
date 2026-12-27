@@ -10,6 +10,8 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string().min(1), description: z.string().min(1),
+    lang: z.enum(['hi', 'en']).default('en'),
+    translationGroup: z.string().min(1).optional(),
     publishedAt: date, updatedAt: date.optional(),
     type: z.enum(['article', 'experiment']),
     tags: z.array(z.string()).default([]), draft: z.boolean().default(true),

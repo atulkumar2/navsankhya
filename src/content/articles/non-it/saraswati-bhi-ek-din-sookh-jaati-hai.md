@@ -3,6 +3,8 @@ title: "सरस्वती भी एक दिन सूख जाती ह
 description: "मंगोलों के साम्राज्य से अर्जुन के गांडीव और भारतीय IT उद्योग की सुस्ती तक, अपनी सफलता में हम समय का कितना हिस्सा मानते हैं?"
 publishedAt: "2026-12-27"
 type: article
+lang: hi
+translationGroup: saraswati
 tags: ["Hindi", "Society", "Philosophy", "Mahabharata", "Technology"]
 draft: false
 ---

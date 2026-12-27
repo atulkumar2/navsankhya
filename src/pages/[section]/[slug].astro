@@ -5,13 +5,58 @@ import PdfExport from '../../components/PdfExport.astro';
 import BlogComments from '../../components/BlogComments.astro';
 import { publishedArticles, formatDate } from '../../lib/content';
 export async function getStaticPaths() {
-  return (await publishedArticles()).map(article => { const [section, slug] = article.id.split('/'); return { params: { section, slug }, props: { article } }; });
+  const articles = await publishedArticles();
+  return articles.map(article => {
+    const [section, slug] = article.id.split('/');
+    const group = article.data.translationGroup;
+    const versions = group ? articles.filter(entry => entry.data.translationGroup === group)
+      .map(entry => ({ lang: entry.data.lang, href: `/${entry.id}/` }))
+      .sort((a, b) => b.lang.localeCompare(a.lang)) : [];
+    if (new Set(versions.map(v => v.lang)).size !== versions.length) {
+      throw new Error(`Duplicate article language in ${group}`);
+    }
+    return { params: { section, slug }, props: { article, versions } };
+  });
 }
-const { article } = Astro.props;
+const { article, versions } = Astro.props;
 const { Content } = await render(article);
 ---
-<Base title={article.data.title} description={article.data.description} image={article.data.cover} imageAlt={article.data.coverAlt} article={article.data}>
-  <article class="wrap reading-page"><a class="back-link" href={`/${Astro.params.section}/`}>← Back to {Astro.params.section === 'it' ? 'IT' : 'Non-IT'} Blog</a><p class="eyebrow">{article.data.type}</p><h1>{article.data.title}</h1><p class="article-description">{article.data.description}</p><div class="article-meta"><span>Atul Kumar</span><time datetime={article.data.publishedAt}>{formatDate(article.data.publishedAt)}</time>{article.data.updatedAt && <span>Updated {formatDate(article.data.updatedAt)}</span>}</div><PdfExport /><div class="tags">{article.data.tags.map(tag => <span>{tag}</span>)}</div>{article.data.cover && <img class="cover-image" src={article.data.cover} alt={article.data.coverAlt ?? ''} />}<div class="prose"><Content /></div>
+<Base alternates={versions.length > 1 ? versions : undefined} title={article.data.title} description={article.data.description} image={article.data.cover} imageAlt={article.data.coverAlt} article={article.data}>
+  <article class="wrap reading-page"><a class="back-link" href={`/${Astro.params.section}/`}>← Back to {Astro.params.section === 'it' ? 'IT' : 'Non-IT'} Blog</a>
+    {versions.length > 1 && (
+      <nav class="languages" aria-label={article.data.lang === 'hi' ? 'लेख की भाषा' : 'Article language'}>
+        {versions.map(({ lang, href }) => (
+          <a lang={lang} hreflang={lang} href={href} aria-current={lang === article.data.lang ? 'page' : undefined}>
+            {lang === 'hi' ? 'हिन्दी' : 'English'}
+          </a>
+        ))}
+      </nav>
+    )}
+    <p class="eyebrow">{article.data.type}</p><h1>{article.data.title}</h1><p class="article-description">{article.data.description}</p><div class="article-meta"><span>Atul Kumar</span><time datetime={article.data.publishedAt}>{formatDate(article.data.publishedAt)}</time>{article.data.updatedAt && <span>Updated {formatDate(article.data.updatedAt)}</span>}</div><PdfExport /><div class="tags">{article.data.tags.map(tag => <span>{tag}</span>)}</div>{article.data.cover && <img class="cover-image" src={article.data.cover} alt={article.data.coverAlt ?? ''} />}<div class="prose"><Content /></div>
     <BlogComments />
   </article>
 </Base>
+
+<style>
+  .languages {
+    display: flex;
+    width: fit-content;
+    margin: 1rem 0;
+    padding: 3px;
+    background: #f2eef9;
+    border-radius: 2rem;
+  }
+  .languages a {
+    display: grid;
+    place-items: center;
+    min-width: 5rem;
+    min-height: 2.5rem;
+    font: 600 15px/1.4 system-ui, sans-serif;
+    color: #52387e;
+    border-radius: inherit;
+    text-decoration: none;
+  }
+  .languages a:hover { text-decoration: underline; }
+  .languages a[aria-current] { background: #583c88; color: white; }
+  @media print { .languages { display: none; } }
+</style>
