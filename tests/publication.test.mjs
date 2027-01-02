@@ -28,3 +28,13 @@ test('Jimny experiment publishes in IT on its India publication date', () => {
   assert.equal(isPublished({ draft: true, publishedAt }, new Date('2026-12-12T12:00:00Z')), false);
   assert.equal(articlePath('it/jimny-exports-ai-research'), '/it/jimny-exports-ai-research/');
 });
+
+test('Kalasa road trip publishes in Non-IT on its India publication date', () => {
+  const source = readFileSync(new URL('../src/content/articles/non-it/kalasa-horanadu-kudremukh-road-trip.md', import.meta.url), 'utf8');
+  const publishedAt = source.match(/^publishedAt: "([^"]+)"/m)?.[1];
+  const draft = source.match(/^draft: (true|false)$/m)?.[1] !== 'false';
+  assert.equal(isPublished({ draft, publishedAt }, new Date('2027-01-02T18:29:59Z')), false);
+  assert.equal(isPublished({ draft, publishedAt }, new Date('2027-01-02T18:30:00Z')), true);
+  assert.equal(isPublished({ draft: true, publishedAt }, new Date('2027-01-03T12:00:00Z')), false);
+  assert.equal(articlePath('non-it/kalasa-horanadu-kudremukh-road-trip'), '/non-it/kalasa-horanadu-kudremukh-road-trip/');
+});
